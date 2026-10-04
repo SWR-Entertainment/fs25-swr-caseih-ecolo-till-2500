@@ -1,0 +1,57 @@
+Case IH Ecolo-Til 2500 (rigid 7-shank) - FS25 node reference
+=============================================================
+Starting point for the vehicle XML. Node names match the Blender objects.
+Check index paths in GIANTS Editor after export (the exporter can reorder children).
+FS25 does not use armatures for attach points. These are plain transform groups (Blender empties) that the XML points to.
+
+Hierarchy (Blender)
+  ecoloTil2500_main        root component + collision (set Dynamic rigid body, compound, in I3D exporter)
+    attachable/
+      attacherJoint          lower-link pin center (Cat 3, 965 mm)
+      topReferenceNode       top-link pin (685 mm above lower pins)
+      connectionHose_electric  7-pin plug location
+    lights/
+      staticLight_tailBrake  red lenses L+R (tail + brake)
+      staticLight_turnLeft   amber lenses: left post rear+front, left end lamp oval + side marker
+      staticLight_turnRight  same, right side
+      lightNodes/            Blender spot lights for real lights
+        realLight_backLight_L / _R
+        realLight_turnLeft_rear / _front
+        realLight_turnRight_rear / _front
+        realLight_turnLeft_rearSide / _side, realLight_turnRight_rearSide / _side  (end-of-bar lamps)
+    workAreas/   workArea_start/_width/_height, testArea_start/_width/_height (5.334 m working width)
+    groundReferenceNodes/  groundReferenceNode_01..03 (at shank points)
+    ai/          aiMarker_left/_right/_back, aiCollisionNode, sizeMarker_center
+    visuals/     all visible meshes
+      rowUnit_XX_coulter, gaugeWheel_X_wheel  -> origins at hubs, use as speedRotatingParts
+
+XML outline (fill in indices / values after export)
+  <attachable>
+    <inputAttacherJoints>
+      <inputAttacherJoint node="attacherJoint" jointType="implement" topReferenceNode="topReferenceNode" .../>
+    </inputAttacherJoints>
+  </attachable>
+  <lights>
+    <staticLights>  tailBrake (back + brake), turnLeft, turnRight </staticLights>
+    <realLights>    backLight_L/R, turnLeft_*, turnRight_* </realLights>
+  </lights>
+  <workAreas> <workArea type="CULTIVATOR"> <area startNode=.. widthNode=.. heightNode=../> <testArea .../> </workArea> </workAreas>
+  <groundReferenceNodes> groundReferenceNode_01..03 </groundReferenceNodes>
+  <speedRotatingParts> coulters (radius 0.254) + gauge wheels (radius 0.30) </speedRotatingParts>
+  <connectionHoses> electric hose at connectionHose_electric </connectionHoses>
+  <ai> <areaMarkers leftNode rightNode backNode/> <collisionTrigger node="aiCollisionNode"/> </ai>
+
+Light lens materials are placeholders (staticLight_red / staticLight_amber). Assign the FS staticLight shader variation in the exporter material panel.
+
+SWR optional work lights (store configurations)
+-----------------------------------------------
+  options/
+    config_workLights_rear   crossbar on 3-pt mast, 2 lamps aimed back over the shanks
+      workLight_rear_housing, staticLight_workRear, realLight_workRear_01/_02
+    config_workLights_side   clamps on both light posts, lamps aimed back and out (40 deg)
+      workLight_side_housing, staticLight_workSide, realLight_workSide_01/_02
+
+Suggested store setup: one configuration with options None / Rear / Side / Rear + Side.
+Each option uses objectChange to show/hide config_workLights_rear and config_workLights_side.
+The matching realLights / staticLights entries go under that option so they only exist when fitted.
+Check the exact configuration and light type names against a base-game FS25 vehicle XML before export.
