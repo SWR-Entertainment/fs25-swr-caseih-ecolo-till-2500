@@ -176,6 +176,8 @@
               <TransformGroup name="rowUnit_01_springRef_R" translation="-0.05 0.06 -0.17" nodeId="272"/>
             </Shape>
           </TransformGroup>
+          <TransformGroup name="rowUnit_01_zFx_coulter" translation="-0.005 0.03 -0.1" nodeId="419"/>
+          <TransformGroup name="rowUnit_01_zFx_shank" translation="0 0.05 -0.55" nodeId="420"/>
         </TransformGroup>
         <TransformGroup name="rowUnit_02" translation="-1.524 0 0" nodeId="273">
           <Shape name="rowUnit_02_coulterArm" translation="0.0450001 0.5 0.175" shapeId="52" clipDistance="300" nodeId="274" castsShadows="true" receiveShadows="true" materialIds="3,6">
@@ -205,6 +207,8 @@
               <TransformGroup name="rowUnit_02_springRef_R" translation="-0.05 0.06 -0.17" nodeId="295"/>
             </Shape>
           </TransformGroup>
+          <TransformGroup name="rowUnit_02_zFx_coulter" translation="-0.005 0.03 -0.1" nodeId="421"/>
+          <TransformGroup name="rowUnit_02_zFx_shank" translation="0 0.05 -0.55" nodeId="422"/>
         </TransformGroup>
         <TransformGroup name="rowUnit_03" translation="-0.762 0 0" nodeId="296">
           <Shape name="rowUnit_03_coulterArm" translation="0.045 0.5 0.175" shapeId="69" clipDistance="300" nodeId="297" castsShadows="true" receiveShadows="true" materialIds="3,6">
@@ -234,6 +238,8 @@
               <TransformGroup name="rowUnit_03_springRef_R" translation="-0.05 0.06 -0.17" nodeId="318"/>
             </Shape>
           </TransformGroup>
+          <TransformGroup name="rowUnit_03_zFx_coulter" translation="-0.005 0.03 -0.1" nodeId="423"/>
+          <TransformGroup name="rowUnit_03_zFx_shank" translation="0 0.05 -0.55" nodeId="424"/>
         </TransformGroup>
         <TransformGroup name="rowUnit_04" nodeId="319">
           <Shape name="rowUnit_04_coulterArm" translation="0.045 0.5 0.175" shapeId="86" clipDistance="300" nodeId="320" castsShadows="true" receiveShadows="true" materialIds="3,6">
@@ -263,6 +269,8 @@
               <TransformGroup name="rowUnit_04_springRef_R" translation="-0.05 0.06 -0.17" nodeId="341"/>
             </Shape>
           </TransformGroup>
+          <TransformGroup name="rowUnit_04_zFx_coulter" translation="-0.005 0.03 -0.1" nodeId="425"/>
+          <TransformGroup name="rowUnit_04_zFx_shank" translation="0 0.05 -0.55" nodeId="426"/>
         </TransformGroup>
         <TransformGroup name="rowUnit_05" translation="0.762 0 0" nodeId="342">
           <Shape name="rowUnit_05_coulterArm" translation="0.045 0.5 0.175" shapeId="103" clipDistance="300" nodeId="343" castsShadows="true" receiveShadows="true" materialIds="3,6">
@@ -292,6 +300,8 @@
               <TransformGroup name="rowUnit_05_springRef_R" translation="-0.05 0.06 -0.17" nodeId="364"/>
             </Shape>
           </TransformGroup>
+          <TransformGroup name="rowUnit_05_zFx_coulter" translation="-0.005 0.03 -0.1" nodeId="427"/>
+          <TransformGroup name="rowUnit_05_zFx_shank" translation="0 0.05 -0.55" nodeId="428"/>
         </TransformGroup>
         <TransformGroup name="rowUnit_06" translation="1.524 0 0" nodeId="365">
           <Shape name="rowUnit_06_coulterArm" translation="0.045 0.5 0.175" shapeId="120" clipDistance="300" nodeId="366" castsShadows="true" receiveShadows="true" materialIds="3,6">
@@ -321,6 +331,8 @@
               <TransformGroup name="rowUnit_06_springRef_R" translation="-0.0500001 0.06 -0.17" nodeId="387"/>
             </Shape>
           </TransformGroup>
+          <TransformGroup name="rowUnit_06_zFx_coulter" translation="-0.005 0.03 -0.1" nodeId="429"/>
+          <TransformGroup name="rowUnit_06_zFx_shank" translation="0 0.05 -0.55" nodeId="430"/>
         </TransformGroup>
         <TransformGroup name="rowUnit_07" translation="2.286 0 0" nodeId="388">
           <Shape name="rowUnit_07_coulterArm" translation="0.0450001 0.5 0.175" shapeId="137" clipDistance="300" nodeId="389" castsShadows="true" receiveShadows="true" materialIds="3,6">
@@ -350,6 +362,8 @@
               <TransformGroup name="rowUnit_07_springRef_R" translation="-0.0499997 0.06 -0.17" nodeId="410"/>
             </Shape>
           </TransformGroup>
+          <TransformGroup name="rowUnit_07_zFx_coulter" translation="-0.005 0.03 -0.1" nodeId="431"/>
+          <TransformGroup name="rowUnit_07_zFx_shank" translation="0 0.05 -0.55" nodeId="432"/>
         </TransformGroup>
         <Shape name="smvSign" translation="0.3 0.85 -0.514" shapeId="154" clipDistance="300" nodeId="411" castsShadows="true" receiveShadows="true" materialIds="15,16,17,6,3"/>
       </TransformGroup>

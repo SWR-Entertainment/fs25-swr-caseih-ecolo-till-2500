@@ -372,6 +372,53 @@
         </workArea>
     </workAreas>
 
+    <workParticles>
+        <effect workAreaIndex="1">
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_01_zFx_coulter">
+                <motionPathEffect textureFilename="$data/vehicles/kinze/planter4900/discEffect01Array.dds" numRows="3" rowLength="18" minFade="0.07" shapeScale="0.5" density="0.75"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_01_zFx_shank">
+                <motionPathEffect textureFilename="$data/effects/cultivator/arrays/sharedCultivatorSweepArray01.dds" numRows="20" rowLength="18" minFade="0.07" density="0.5" isCultivatorSweepEffect="true"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_02_zFx_coulter">
+                <motionPathEffect textureFilename="$data/vehicles/kinze/planter4900/discEffect01Array.dds" numRows="3" rowLength="18" minFade="0.07" shapeScale="0.5" density="0.75"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_02_zFx_shank">
+                <motionPathEffect textureFilename="$data/effects/cultivator/arrays/sharedCultivatorSweepArray01.dds" numRows="20" rowLength="18" minFade="0.07" density="0.5" isCultivatorSweepEffect="true"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_03_zFx_coulter">
+                <motionPathEffect textureFilename="$data/vehicles/kinze/planter4900/discEffect01Array.dds" numRows="3" rowLength="18" minFade="0.07" shapeScale="0.5" density="0.75"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_03_zFx_shank">
+                <motionPathEffect textureFilename="$data/effects/cultivator/arrays/sharedCultivatorSweepArray01.dds" numRows="20" rowLength="18" minFade="0.07" density="0.5" isCultivatorSweepEffect="true"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_04_zFx_coulter">
+                <motionPathEffect textureFilename="$data/vehicles/kinze/planter4900/discEffect01Array.dds" numRows="3" rowLength="18" minFade="0.07" shapeScale="0.5" density="0.75"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_04_zFx_shank">
+                <motionPathEffect textureFilename="$data/effects/cultivator/arrays/sharedCultivatorSweepArray01.dds" numRows="20" rowLength="18" minFade="0.07" density="0.5" isCultivatorSweepEffect="true"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_05_zFx_coulter">
+                <motionPathEffect textureFilename="$data/vehicles/kinze/planter4900/discEffect01Array.dds" numRows="3" rowLength="18" minFade="0.07" shapeScale="0.5" density="0.75"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_05_zFx_shank">
+                <motionPathEffect textureFilename="$data/effects/cultivator/arrays/sharedCultivatorSweepArray01.dds" numRows="20" rowLength="18" minFade="0.07" density="0.5" isCultivatorSweepEffect="true"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_06_zFx_coulter">
+                <motionPathEffect textureFilename="$data/vehicles/kinze/planter4900/discEffect01Array.dds" numRows="3" rowLength="18" minFade="0.07" shapeScale="0.5" density="0.75"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_06_zFx_shank">
+                <motionPathEffect textureFilename="$data/effects/cultivator/arrays/sharedCultivatorSweepArray01.dds" numRows="20" rowLength="18" minFade="0.07" density="0.5" isCultivatorSweepEffect="true"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_07_zFx_coulter">
+                <motionPathEffect textureFilename="$data/vehicles/kinze/planter4900/discEffect01Array.dds" numRows="3" rowLength="18" minFade="0.07" shapeScale="0.5" density="0.75"/>
+            </effectNode>
+            <effectNode effectClass="CultivatorMotionPathEffect" effectType="CULTIVATOR" linkNode="rowUnit_07_zFx_shank">
+                <motionPathEffect textureFilename="$data/effects/cultivator/arrays/sharedCultivatorSweepArray01.dds" numRows="20" rowLength="18" minFade="0.07" density="0.5" isCultivatorSweepEffect="true"/>
+            </effectNode>
+        </effect>
+    </workParticles>
+
     <speedRotatingParts>
         <speedRotatingPart node="rowUnit_01_coulter" radius="0.254" onlyActiveWhenLowered="true"/>
         <speedRotatingPart node="rowUnit_02_coulter" radius="0.254" onlyActiveWhenLowered="true"/>
@@ -730,5 +777,19 @@
         <i3dMapping id="workArea_height" node="0>10|3"/>
         <i3dMapping id="workArea_start" node="0>10|4"/>
         <i3dMapping id="workArea_width" node="0>10|5"/>
+        <i3dMapping id="rowUnit_01_zFx_coulter" node="0>9|11|5"/>
+        <i3dMapping id="rowUnit_01_zFx_shank" node="0>9|11|6"/>
+        <i3dMapping id="rowUnit_02_zFx_coulter" node="0>9|12|5"/>
+        <i3dMapping id="rowUnit_02_zFx_shank" node="0>9|12|6"/>
+        <i3dMapping id="rowUnit_03_zFx_coulter" node="0>9|13|5"/>
+        <i3dMapping id="rowUnit_03_zFx_shank" node="0>9|13|6"/>
+        <i3dMapping id="rowUnit_04_zFx_coulter" node="0>9|14|5"/>
+        <i3dMapping id="rowUnit_04_zFx_shank" node="0>9|14|6"/>
+        <i3dMapping id="rowUnit_05_zFx_coulter" node="0>9|15|5"/>
+        <i3dMapping id="rowUnit_05_zFx_shank" node="0>9|15|6"/>
+        <i3dMapping id="rowUnit_06_zFx_coulter" node="0>9|16|5"/>
+        <i3dMapping id="rowUnit_06_zFx_shank" node="0>9|16|6"/>
+        <i3dMapping id="rowUnit_07_zFx_coulter" node="0>9|17|5"/>
+        <i3dMapping id="rowUnit_07_zFx_shank" node="0>9|17|6"/>
     </i3dMappings>
 </vehicle>
