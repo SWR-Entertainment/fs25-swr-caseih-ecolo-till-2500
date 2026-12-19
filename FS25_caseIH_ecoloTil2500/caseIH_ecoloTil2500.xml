@@ -343,8 +343,8 @@
 
     <attachable>
         <inputAttacherJoints>
-            <inputAttacherJoint node="attacherJoint" jointType="implement" topReferenceNode="topReferenceNode" allowsLowering="true" lowerRotLimitScale="0.025 0 0.2" upperRotationOffset="10" lowerRotationOffset="-2" rotLimitThreshold="0.88" transLimitThreshold="0.88">
-                <distanceToGround lower="0.32" upper="1.05"/>
+            <inputAttacherJoint node="attacherJoint" jointType="implement" topReferenceNode="topReferenceNode" allowsLowering="true" lowerRotLimitScale="0 0 0" upperRotationOffset="4" lowerRotationOffset="0" rotLimitThreshold="0.88" transLimitThreshold="0.88">
+                <distanceToGround lower="0.58" upper="1.05"/>
                 <bottomArm categories="3" ballType="1"/>
             </inputAttacherJoint>
         </inputAttacherJoints>
