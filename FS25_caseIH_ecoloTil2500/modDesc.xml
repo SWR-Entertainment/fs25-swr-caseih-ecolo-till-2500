@@ -12,7 +12,6 @@ Store options:
 - Shank type: Parabolic, MRD or No-Till
 - Shank spacing: 30, 36, 38 or 40 in
 - Shank mount: Spring reset or Shear bolt
-- Work lights: Rear, Side or both
 
 Working width: 5.3 m to 7.1 m depending on spacing.
 Recommended power: 210 hp.
@@ -30,11 +29,7 @@ SWR Entertainment]]></en>
         <text name="swr_configuration_shankType"><en>Shank type</en></text>
         <text name="swr_configuration_shankSpacing"><en>Shank spacing</en></text>
         <text name="swr_configuration_shankMount"><en>Shank mount</en></text>
-        <text name="swr_configuration_workLights"><en>Work lights</en></text>
         <text name="swr_springReset"><en>Spring reset</en></text>
         <text name="swr_shearBolt"><en>Shear bolt</en></text>
-        <text name="swr_workLightsRear"><en>Rear</en></text>
-        <text name="swr_workLightsSide"><en>Side</en></text>
-        <text name="swr_workLightsBoth"><en>Rear + side</en></text>
     </l10n>
 </modDesc>

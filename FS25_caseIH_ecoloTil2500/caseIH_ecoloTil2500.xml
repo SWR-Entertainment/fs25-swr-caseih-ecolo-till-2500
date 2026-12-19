@@ -318,28 +318,6 @@
         </design3Configuration>
     </design3Configurations>
 
-    <design4Configurations title="$l10n_swr_configuration_workLights">
-        <design4Configuration name="$l10n_configuration_valueNo" price="0">
-            <objectChange node="config_workLights_rear" visibilityActive="false"/>
-            <objectChange node="workLights_side_L" visibilityActive="false"/>
-            <objectChange node="workLights_side_R" visibilityActive="false"/>
-        </design4Configuration>
-        <design4Configuration name="$l10n_swr_workLightsRear" price="450">
-            <objectChange node="config_workLights_rear" visibilityActive="true"/>
-            <objectChange node="workLights_side_L" visibilityActive="false"/>
-            <objectChange node="workLights_side_R" visibilityActive="false"/>
-        </design4Configuration>
-        <design4Configuration name="$l10n_swr_workLightsSide" price="450">
-            <objectChange node="config_workLights_rear" visibilityActive="false"/>
-            <objectChange node="workLights_side_L" visibilityActive="true"/>
-            <objectChange node="workLights_side_R" visibilityActive="true"/>
-        </design4Configuration>
-        <design4Configuration name="$l10n_swr_workLightsBoth" price="850">
-            <objectChange node="config_workLights_rear" visibilityActive="true"/>
-            <objectChange node="workLights_side_L" visibilityActive="true"/>
-            <objectChange node="workLights_side_R" visibilityActive="true"/>
-        </design4Configuration>
-    </design4Configurations>
 
     <attachable>
         <inputAttacherJoints>
@@ -485,37 +463,6 @@
         </movingParts>
     </cylindered>
 
-    <lights>
-        <realLights>
-            <high>
-                <light          node="realLight_backLight_L" lightTypes="0"/>
-                <light          node="realLight_backLight_R" lightTypes="0"/>
-                <brakeLight     node="realLight_backLight_L"/>
-                <brakeLight     node="realLight_backLight_R"/>
-                <turnLightLeft  node="realLight_turnLeft_rear"/>
-                <turnLightLeft  node="realLight_turnLeft_front"/>
-                <turnLightLeft  node="realLight_turnLeft_rearSide"/>
-                <turnLightLeft  node="realLight_turnLeft_side"/>
-                <turnLightRight node="realLight_turnRight_rear"/>
-                <turnLightRight node="realLight_turnRight_front"/>
-                <turnLightRight node="realLight_turnRight_rearSide"/>
-                <turnLightRight node="realLight_turnRight_side"/>
-                <light          node="realLight_workRear_01" lightTypes="1 2"/>
-                <light          node="realLight_workRear_02" lightTypes="1 2"/>
-                <light          node="realLight_workSide_01" lightTypes="1 2"/>
-                <light          node="realLight_workSide_02" lightTypes="1 2"/>
-                <light          node="lensLight_tail_L" lightTypes="0"/>
-                <brakeLight     node="lensLight_tail_L"/>
-                <turnLightLeft  node="lensLight_turn_L"/>
-                <light          node="lensLight_tail_R" lightTypes="0"/>
-                <brakeLight     node="lensLight_tail_R"/>
-                <turnLightRight node="lensLight_turn_R"/>
-                <light          node="lensLight_workRear" lightTypes="1 2"/>
-                <light          node="lensLight_workSide_L" lightTypes="1 2"/>
-                <light          node="lensLight_workSide_R" lightTypes="1 2"/>
-            </high>
-        </realLights>
-    </lights>
 
     <cultivator isSubsoiler="true" useDeepMode="false">
         <sounds>
