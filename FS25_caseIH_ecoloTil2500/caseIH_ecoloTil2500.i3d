@@ -64,7 +64,7 @@
         <TransformGroup name="sizeMarker_center" translation="0 0 -0.025" nodeId="179"/>
       </TransformGroup>
       <TransformGroup name="attachable" nodeId="180">
-        <TransformGroup name="attacherJoint" translation="0 0.6 0.57" nodeId="181"/>
+        <TransformGroup name="attacherJoint" translation="0 0.6 0.57" rotation="0 90 0" nodeId="181"/>
         <TransformGroup name="connectionHose_electric" translation="0.15 1.2 0.5" nodeId="182"/>
         <TransformGroup name="topReferenceNode" translation="0 1.285 0.57" nodeId="183"/>
       </TransformGroup>
