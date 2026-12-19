@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="caseIH_ecoloTil2500" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="8" filename="textures/caseIH_ecoloTil2500_decal.dds"/>
+    <File fileId="18" filename="textures/caseIH_logo_decal.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="black_paint" materialId="3" diffuseColor="0.0117647 0.0117647 0.0117647 1" specularColor="0.54902 1 0.2">
+    </Material>
+    <Material name="caseIH_red" materialId="12" diffuseColor="0.478431 0.0117647 0.0156863 1" specularColor="0.65098 1 0.2">
+    </Material>
+    <Material name="collision" materialId="1" diffuseColor="0.2 0.8 0.2 1" specularColor="0.501961 1 0">
+    </Material>
+    <Material name="decal_caseIH_logo" materialId="11" specularColor="0.6 1 0">
+      <Texture fileId="18"/>
+    </Material>
+    <Material name="decal_ecoloTil2500" materialId="5" specularColor="0.6 1 0">
+      <Texture fileId="8"/>
+    </Material>
+    <Material name="plastic_black" materialId="4" diffuseColor="0.0313726 0.0313726 0.0313726 1" specularColor="0.501961 1 0">
+    </Material>
+    <Material name="reflector_red" materialId="7" diffuseColor="0.501961 0 0 1" specularColor="0.74902 1 0">
+    </Material>
+    <Material name="reflector_yellow" materialId="8" diffuseColor="0.901961 0.74902 0 1" specularColor="0.701961 1 0">
+    </Material>
+    <Material name="rim_silver" materialId="14" diffuseColor="0.6 0.6 0.619608 1" specularColor="0.65098 1 0.6">
+    </Material>
+    <Material name="rubber" materialId="13" diffuseColor="0.0196078 0.0196078 0.0196078 1" specularColor="0.14902 1 0">
+    </Material>
+    <Material name="smv_backing" materialId="15" diffuseColor="0.0784314 0.0784314 0.0784314 1" specularColor="0.501961 1 0.4">
+    </Material>
+    <Material name="smv_orange" materialId="17" diffuseColor="1 0.2 0 1" specularColor="0.6 1 0">
+    </Material>
+    <Material name="smv_red_reflective" materialId="16" diffuseColor="0.54902 0 0.0117647 1" specularColor="0.74902 1 0.301961">
+    </Material>
+    <Material name="staticLight_amber" materialId="10" diffuseColor="0.6 0.22 0 1" specularColor="0.85098 1 0">
+    </Material>
+    <Material name="staticLight_red" materialId="9" diffuseColor="0.35 0 0 1" specularColor="0.85098 1 0">
+    </Material>
+    <Material name="staticLight_white" materialId="2" diffuseColor="0.6 0.6 0.6 1" specularColor="0.85098 1 0">
+    </Material>
+    <Material name="steel_worn" materialId="6" diffuseColor="0.54902 0.54902 0.54902 1" specularColor="0.6 1 1">
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="caseIH_ecoloTil2500.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="ecoloTil2500_main" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="300" nodeId="173" castsShadows="false" receiveShadows="true" nonRenderable="true" materialIds="1">
+      <TransformGroup name="ai" nodeId="174">
+        <TransformGroup name="aiCollisionNode" translation="0 0.85 -0.025" nodeId="175"/>
+        <TransformGroup name="aiMarker_back" translation="2.667 0 -0.62" nodeId="176"/>
+        <TransformGroup name="aiMarker_left" translation="2.667 0 -0.38" nodeId="177"/>
+        <TransformGroup name="aiMarker_right" translation="-2.667 0 -0.38" nodeId="178"/>
+        <TransformGroup name="sizeMarker_center" translation="0 0 -0.025" nodeId="179"/>
+      </TransformGroup>
+      <TransformGroup name="attachable" nodeId="180">
+        <TransformGroup name="attacherJoint" translation="0 0.6 0.57" nodeId="181"/>
+        <TransformGroup name="connectionHose_electric" translation="0.15 1.2 0.5" nodeId="182"/>
+        <TransformGroup name="topReferenceNode" translation="0 1.285 0.57" nodeId="183"/>
+      </TransformGroup>
+      <TransformGroup name="groundReferenceNodes" nodeId="184">
+        <TransformGroup name="groundReferenceNode_01" translation="-2.286 0.05 -0.45" nodeId="185"/>
+        <TransformGroup name="groundReferenceNode_02" translation="0 0.05 -0.45" nodeId="186"/>
+        <TransformGroup name="groundReferenceNode_03" translation="2.286 0.05 -0.45" nodeId="187"/>
+      </TransformGroup>
+      <TransformGroup name="lights" nodeId="188">
+        <TransformGroup name="lightNodes" nodeId="189"/>
+      </TransformGroup>
+      <TransformGroup name="options" nodeId="190">
+        <TransformGroup name="config_workLights_rear" visibility="false" nodeId="191">
+          <Light name="realLight_workRear_01" translation="-0.339033 1.33378 0.435729" rotation="-22 8 3.43147e-07" clipDistance="75" nodeId="192" type="spot" color="1 0.97 0.9" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="30" coneAngle="75" dropOff="4"/>
+          <Light name="realLight_workRear_02" translation="0.339033 1.33378 0.435729" rotation="-22 -8 -3.43147e-07" clipDistance="75" nodeId="193" type="spot" color="1 0.97 0.9" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="30" coneAngle="75" dropOff="4"/>
+          <Shape name="staticLight_workRear" translation="0 1.36 0.5" shapeId="2" clipDistance="300" nodeId="194" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          <Shape name="workLight_rear_housing" translation="0 1.21 0.5" shapeId="3" clipDistance="300" nodeId="195" castsShadows="true" receiveShadows="true" materialIds="3,4"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="side_L" nodeId="196">
+        <Shape name="collision_wing_L" shapeId="4" visibility="false" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="197" castsShadows="false" receiveShadows="true" nonRenderable="true" materialIds="1"/>
+        <Shape name="decal_ecoloTil_L" translation="2.4915 0.85 -0.025" shapeId="5" clipDistance="100" nodeId="198" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="5"/>
+        <Light name="realLight_backLight_L" translation="2.355 1.77 -0.569" rotation="-4.32571e-06 -0 0" clipDistance="75" nodeId="199" type="spot" color="1 0 0" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="8" coneAngle="110" dropOff="4"/>
+        <Light name="realLight_turnLeft_front" translation="2.445 1.77 -0.409" rotation="-4.32571e-06 180 5.75742e-13" clipDistance="75" nodeId="200" type="spot" color="1 0.4 0" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="8" coneAngle="110" dropOff="4"/>
+        <Light name="realLight_turnLeft_rear" translation="2.445 1.77 -0.569" rotation="-4.32571e-06 -0 0" clipDistance="75" nodeId="201" type="spot" color="1 0.4 0" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="8" coneAngle="110" dropOff="4"/>
+        <Light name="realLight_turnLeft_rearSide" translation="2.69 0.85 -0.49" rotation="-4.32571e-06 -0 0" clipDistance="75" nodeId="202" type="spot" color="1 0.4 0" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="4" coneAngle="110" dropOff="4"/>
+        <Light name="realLight_turnLeft_side" translation="2.76 0.85 -0.35" rotation="2.50448e-06 -90 0" clipDistance="75" nodeId="203" type="spot" color="1 0.4 0" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="4" coneAngle="110" dropOff="4"/>
+        <Shape name="side_L_housing" translation="0 0.85 -0.35" shapeId="6" clipDistance="300" nodeId="204" castsShadows="true" receiveShadows="true" materialIds="3,6,7,4,8"/>
+        <Shape name="staticLight_tailBrake_L" translation="0 1.77 -0.549" shapeId="7" clipDistance="300" nodeId="205" castsShadows="true" receiveShadows="true" materialIds="9"/>
+        <Shape name="staticLight_turnLeft" translation="2.4 1.35 -0.35" shapeId="8" clipDistance="300" nodeId="206" castsShadows="true" receiveShadows="true" materialIds="10"/>
+        <TransformGroup name="workLights_side_L" visibility="false" nodeId="207">
+          <Light name="realLight_workSide_02" translation="2.59346 1.59188 -0.540796" rotation="-15 -40 -1.72576e-06" clipDistance="75" nodeId="208" type="spot" color="1 0.97 0.9" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="30" coneAngle="75" dropOff="4"/>
+          <Shape name="staticLight_workSide_L" translation="0 1.61 -0.35" shapeId="9" clipDistance="300" nodeId="209" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          <Shape name="workLight_side_housing_L" translation="0 1.49 -0.35" shapeId="10" clipDistance="300" nodeId="210" castsShadows="true" receiveShadows="true" materialIds="3,6,4"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="side_R" nodeId="211">
+        <Shape name="collision_wing_R" shapeId="11" visibility="false" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="212" castsShadows="false" receiveShadows="true" nonRenderable="true" materialIds="1"/>
+        <Shape name="decal_ecoloTil_R" translation="-2.4915 0.85 -0.025" shapeId="12" clipDistance="100" nodeId="213" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="5"/>
+        <Light name="realLight_backLight_R" translation="-2.355 1.77 -0.569" rotation="-4.32571e-06 -0 0" clipDistance="75" nodeId="214" type="spot" color="1 0 0" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="8" coneAngle="110" dropOff="4"/>
+        <Light name="realLight_turnRight_front" translation="-2.445 1.77 -0.409" rotation="-4.32571e-06 180 5.75742e-13" clipDistance="75" nodeId="215" type="spot" color="1 0.4 0" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="8" coneAngle="110" dropOff="4"/>
+        <Light name="realLight_turnRight_rear" translation="-2.445 1.77 -0.569" rotation="-4.32571e-06 -0 0" clipDistance="75" nodeId="216" type="spot" color="1 0.4 0" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="8" coneAngle="110" dropOff="4"/>
+        <Light name="realLight_turnRight_rearSide" translation="-2.69 0.85 -0.49" rotation="-4.32571e-06 -0 0" clipDistance="75" nodeId="217" type="spot" color="1 0.4 0" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="4" coneAngle="110" dropOff="4"/>
+        <Light name="realLight_turnRight_side" translation="-2.76 0.85 -0.35" rotation="-4.32571e-06 90 0" clipDistance="75" nodeId="218" type="spot" color="1 0.4 0" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="4" coneAngle="110" dropOff="4"/>
+        <Shape name="side_R_housing" translation="0 0.85 -0.35" shapeId="13" clipDistance="300" nodeId="219" castsShadows="true" receiveShadows="true" materialIds="3,6,7,4,8"/>
+        <Shape name="staticLight_tailBrake_R" translation="0 1.77 -0.549" shapeId="14" clipDistance="300" nodeId="220" castsShadows="true" receiveShadows="true" materialIds="9"/>
+        <Shape name="staticLight_turnRight" translation="-2.4 1.35 -0.35" shapeId="15" clipDistance="300" nodeId="221" castsShadows="true" receiveShadows="true" materialIds="10"/>
+        <TransformGroup name="workLights_side_R" visibility="false" nodeId="222">
+          <Light name="realLight_workSide_01" translation="-2.59346 1.59188 -0.540796" rotation="-15 40 1.72576e-06" clipDistance="75" nodeId="223" type="spot" color="1 0.97 0.9" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="30" coneAngle="75" dropOff="4"/>
+          <Shape name="staticLight_workSide_R" translation="0 1.61 -0.35" shapeId="16" clipDistance="300" nodeId="224" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          <Shape name="workLight_side_housing_R" translation="0 1.49 -0.35" shapeId="17" clipDistance="300" nodeId="225" castsShadows="true" receiveShadows="true" materialIds="3,6,4"/>
+        </TransformGroup>
+      </TransformGroup>
+      <Shape name="support_col_front" translation="0 0.03 0.45" shapeId="18" visibility="false" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="226" castsShadows="false" receiveShadows="true" nonRenderable="true" materialIds="1"/>
+      <Shape name="support_col_rear" translation="0 0.03 -0.5" shapeId="19" visibility="false" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="227" castsShadows="false" receiveShadows="true" nonRenderable="true" materialIds="1"/>
+      <TransformGroup name="visuals" nodeId="228">
+        <Shape name="decal_caseIH_rear" translation="-0.38 0.85 -0.4405" shapeId="20" clipDistance="100" nodeId="229" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="11"/>
+        <Shape name="frame" shapeId="21" clipDistance="300" nodeId="230" castsShadows="true" receiveShadows="true" materialIds="6,12,3"/>
+        <Shape name="frame_beams_30" translation="0 0.85 0" shapeId="22" clipDistance="300" nodeId="231" castsShadows="true" receiveShadows="true" materialIds="12"/>
+        <Shape name="frame_beams_36" translation="0 0.85 0" shapeId="23" visibility="false" clipDistance="300" nodeId="232" castsShadows="true" receiveShadows="true" materialIds="12"/>
+        <Shape name="frame_beams_38" translation="0 0.85 0" shapeId="24" visibility="false" clipDistance="300" nodeId="233" castsShadows="true" receiveShadows="true" materialIds="12"/>
+        <Shape name="frame_beams_40" translation="0 0.85 0" shapeId="25" visibility="false" clipDistance="300" nodeId="234" castsShadows="true" receiveShadows="true" materialIds="12"/>
+        <TransformGroup name="gaugeWheel_L" translation="1.905 0 0" nodeId="235">
+          <Shape name="gaugeWheel_L_frame" translation="0 0.85 0.3" shapeId="26" clipDistance="300" nodeId="236" castsShadows="true" receiveShadows="true" materialIds="6,3"/>
+          <TransformGroup name="gaugeWheel_L_repr" translation="0 0.3 0.7" nodeId="237">
+            <Shape name="gaugeWheel_L_wheel" shapeId="27" clipDistance="300" nodeId="238" castsShadows="true" receiveShadows="true" doubleSided="true" materialIds="13,14,6"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="gaugeWheel_R" translation="-1.905 0 0" nodeId="239">
+          <Shape name="gaugeWheel_R_frame" translation="0 0.85 0.3" shapeId="28" clipDistance="300" nodeId="240" castsShadows="true" receiveShadows="true" materialIds="6,3"/>
+          <TransformGroup name="gaugeWheel_R_repr" translation="0 0.3 0.7" nodeId="241">
+            <Shape name="gaugeWheel_R_wheel" shapeId="29" clipDistance="300" nodeId="242" castsShadows="true" receiveShadows="true" doubleSided="true" materialIds="13,14,6"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="parkingStand_L" translation="1.143 0 0" nodeId="243">
+          <Shape name="parkingStand_L_leg" translation="1.143 0.7 0.45" shapeId="30" clipDistance="300" nodeId="244" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <Shape name="parkingStand_L_mount" translation="1.143 0.85 0.45" shapeId="31" clipDistance="300" nodeId="245" castsShadows="true" receiveShadows="true" materialIds="6,3"/>
+        </TransformGroup>
+        <TransformGroup name="parkingStand_R" translation="-1.143 0 0" nodeId="246">
+          <Shape name="parkingStand_R_leg" translation="-1.143 0.7 0.45" shapeId="32" clipDistance="300" nodeId="247" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <Shape name="parkingStand_R_mount" translation="-1.143 0.85 0.45" shapeId="33" clipDistance="300" nodeId="248" castsShadows="true" receiveShadows="true" materialIds="6,3"/>
+        </TransformGroup>
+        <Shape name="plugHolder" shapeId="34" clipDistance="300" nodeId="249" castsShadows="true" receiveShadows="true" materialIds="3"/>
+        <TransformGroup name="rowUnit_01" translation="-2.286 0 0" nodeId="250">
+          <Shape name="rowUnit_01_coulterArm" translation="0.0450001 0.5 0.175" shapeId="35" clipDistance="300" nodeId="251" castsShadows="true" receiveShadows="true" materialIds="3,6">
+            <Shape name="rowUnit_01_coulter" translation="-0.0550001 -0.246 -0.275" shapeId="36" clipDistance="300" nodeId="252" castsShadows="true" receiveShadows="true" materialIds="6,3"/>
+            <TransformGroup name="rowUnit_01_coulterSpringRef" translation="0 0.12 -0.235" nodeId="253"/>
+          </Shape>
+          <Shape name="rowUnit_01_coulterMount" translation="0.0450001 0.85 0.175" shapeId="37" clipDistance="300" nodeId="254" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <Shape name="rowUnit_01_coulterSpring" translation="0.0450001 0.62 0.125" rotation="-0 180 -0" shapeId="38" clipDistance="300" nodeId="255" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <TransformGroup name="rowUnit_01_shearBolt" visibility="false" nodeId="256">
+            <Shape name="rowUnit_01_shankSB_mrd" translation="0 0.6 -0.51" shapeId="39" visibility="false" clipDistance="300" nodeId="257" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_01_shankSB_noTill" translation="0 0.6 -0.51" shapeId="40" visibility="false" clipDistance="300" nodeId="258" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_01_shankSB_parabolic" translation="0 0.6 -0.51" shapeId="41" clipDistance="300" nodeId="259" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_01_shearMount" translation="0 0.6 -0.55" shapeId="42" clipDistance="300" nodeId="260" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          </TransformGroup>
+          <TransformGroup name="rowUnit_01_springReset" nodeId="261">
+            <Shape name="rowUnit_01_mount" translation="0 0.85 -0.35" shapeId="43" clipDistance="300" nodeId="262" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_01_spring_L" translation="0.05 0.26 -0.33" rotation="90 -0 0" shapeId="44" clipDistance="300" nodeId="263" castsShadows="true" receiveShadows="true" materialIds="3"/>
+              <Shape name="rowUnit_01_spring_R" translation="-0.05 0.26 -0.33" rotation="90 -0 0" shapeId="45" clipDistance="300" nodeId="264" castsShadows="true" receiveShadows="true" materialIds="3"/>
+            </Shape>
+            <Shape name="rowUnit_01_shank" translation="0 0.6 -0.51" shapeId="46" clipDistance="300" nodeId="265" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_01_rod_L" translation="0.05 0.06 -0.17" shapeId="47" clipDistance="300" nodeId="266" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_01_rod_R" translation="-0.05 0.06 -0.17" shapeId="48" clipDistance="300" nodeId="267" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_01_shank_mrd" shapeId="49" visibility="false" clipDistance="300" nodeId="268" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_01_shank_noTill" shapeId="50" visibility="false" clipDistance="300" nodeId="269" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_01_shank_parabolic" shapeId="51" clipDistance="300" nodeId="270" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <TransformGroup name="rowUnit_01_springRef_L" translation="0.05 0.06 -0.17" nodeId="271"/>
+              <TransformGroup name="rowUnit_01_springRef_R" translation="-0.05 0.06 -0.17" nodeId="272"/>
+            </Shape>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="rowUnit_02" translation="-1.524 0 0" nodeId="273">
+          <Shape name="rowUnit_02_coulterArm" translation="0.0450001 0.5 0.175" shapeId="52" clipDistance="300" nodeId="274" castsShadows="true" receiveShadows="true" materialIds="3,6">
+            <Shape name="rowUnit_02_coulter" translation="-0.0550001 -0.246 -0.275" shapeId="53" clipDistance="300" nodeId="275" castsShadows="true" receiveShadows="true" materialIds="6,3"/>
+            <TransformGroup name="rowUnit_02_coulterSpringRef" translation="0 0.12 -0.235" nodeId="276"/>
+          </Shape>
+          <Shape name="rowUnit_02_coulterMount" translation="0.0450001 0.85 0.175" shapeId="54" clipDistance="300" nodeId="277" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <Shape name="rowUnit_02_coulterSpring" translation="0.0450001 0.62 0.125" rotation="-0 180 -0" shapeId="55" clipDistance="300" nodeId="278" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <TransformGroup name="rowUnit_02_shearBolt" visibility="false" nodeId="279">
+            <Shape name="rowUnit_02_shankSB_mrd" translation="0 0.6 -0.51" shapeId="56" visibility="false" clipDistance="300" nodeId="280" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_02_shankSB_noTill" translation="0 0.6 -0.51" shapeId="57" visibility="false" clipDistance="300" nodeId="281" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_02_shankSB_parabolic" translation="0 0.6 -0.51" shapeId="58" clipDistance="300" nodeId="282" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_02_shearMount" translation="0 0.6 -0.55" shapeId="59" clipDistance="300" nodeId="283" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          </TransformGroup>
+          <TransformGroup name="rowUnit_02_springReset" nodeId="284">
+            <Shape name="rowUnit_02_mount" translation="0 0.85 -0.35" shapeId="60" clipDistance="300" nodeId="285" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_02_spring_L" translation="0.0500001 0.26 -0.33" rotation="90 -0 0" shapeId="61" clipDistance="300" nodeId="286" castsShadows="true" receiveShadows="true" materialIds="3"/>
+              <Shape name="rowUnit_02_spring_R" translation="-0.05 0.26 -0.33" rotation="90 -0 0" shapeId="62" clipDistance="300" nodeId="287" castsShadows="true" receiveShadows="true" materialIds="3"/>
+            </Shape>
+            <Shape name="rowUnit_02_shank" translation="0 0.6 -0.51" shapeId="63" clipDistance="300" nodeId="288" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_02_rod_L" translation="0.0500001 0.06 -0.17" shapeId="64" clipDistance="300" nodeId="289" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_02_rod_R" translation="-0.05 0.06 -0.17" shapeId="65" clipDistance="300" nodeId="290" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_02_shank_mrd" shapeId="66" visibility="false" clipDistance="300" nodeId="291" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_02_shank_noTill" shapeId="67" visibility="false" clipDistance="300" nodeId="292" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_02_shank_parabolic" shapeId="68" clipDistance="300" nodeId="293" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <TransformGroup name="rowUnit_02_springRef_L" translation="0.0500001 0.06 -0.17" nodeId="294"/>
+              <TransformGroup name="rowUnit_02_springRef_R" translation="-0.05 0.06 -0.17" nodeId="295"/>
+            </Shape>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="rowUnit_03" translation="-0.762 0 0" nodeId="296">
+          <Shape name="rowUnit_03_coulterArm" translation="0.045 0.5 0.175" shapeId="69" clipDistance="300" nodeId="297" castsShadows="true" receiveShadows="true" materialIds="3,6">
+            <Shape name="rowUnit_03_coulter" translation="-0.055 -0.246 -0.275" shapeId="70" clipDistance="300" nodeId="298" castsShadows="true" receiveShadows="true" materialIds="6,3"/>
+            <TransformGroup name="rowUnit_03_coulterSpringRef" translation="0 0.12 -0.235" nodeId="299"/>
+          </Shape>
+          <Shape name="rowUnit_03_coulterMount" translation="0.045 0.85 0.175" shapeId="71" clipDistance="300" nodeId="300" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <Shape name="rowUnit_03_coulterSpring" translation="0.045 0.62 0.125" rotation="-0 180 -0" shapeId="72" clipDistance="300" nodeId="301" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <TransformGroup name="rowUnit_03_shearBolt" visibility="false" nodeId="302">
+            <Shape name="rowUnit_03_shankSB_mrd" translation="0 0.6 -0.51" shapeId="73" visibility="false" clipDistance="300" nodeId="303" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_03_shankSB_noTill" translation="0 0.6 -0.51" shapeId="74" visibility="false" clipDistance="300" nodeId="304" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_03_shankSB_parabolic" translation="0 0.6 -0.51" shapeId="75" clipDistance="300" nodeId="305" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_03_shearMount" translation="0 0.6 -0.55" shapeId="76" clipDistance="300" nodeId="306" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          </TransformGroup>
+          <TransformGroup name="rowUnit_03_springReset" nodeId="307">
+            <Shape name="rowUnit_03_mount" translation="0 0.85 -0.35" shapeId="77" clipDistance="300" nodeId="308" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_03_spring_L" translation="0.05 0.26 -0.33" rotation="90 -0 0" shapeId="78" clipDistance="300" nodeId="309" castsShadows="true" receiveShadows="true" materialIds="3"/>
+              <Shape name="rowUnit_03_spring_R" translation="-0.05 0.26 -0.33" rotation="90 -0 0" shapeId="79" clipDistance="300" nodeId="310" castsShadows="true" receiveShadows="true" materialIds="3"/>
+            </Shape>
+            <Shape name="rowUnit_03_shank" translation="0 0.6 -0.51" shapeId="80" clipDistance="300" nodeId="311" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_03_rod_L" translation="0.05 0.06 -0.17" shapeId="81" clipDistance="300" nodeId="312" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_03_rod_R" translation="-0.05 0.06 -0.17" shapeId="82" clipDistance="300" nodeId="313" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_03_shank_mrd" shapeId="83" visibility="false" clipDistance="300" nodeId="314" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_03_shank_noTill" shapeId="84" visibility="false" clipDistance="300" nodeId="315" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_03_shank_parabolic" shapeId="85" clipDistance="300" nodeId="316" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <TransformGroup name="rowUnit_03_springRef_L" translation="0.05 0.06 -0.17" nodeId="317"/>
+              <TransformGroup name="rowUnit_03_springRef_R" translation="-0.05 0.06 -0.17" nodeId="318"/>
+            </Shape>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="rowUnit_04" nodeId="319">
+          <Shape name="rowUnit_04_coulterArm" translation="0.045 0.5 0.175" shapeId="86" clipDistance="300" nodeId="320" castsShadows="true" receiveShadows="true" materialIds="3,6">
+            <Shape name="rowUnit_04_coulter" translation="-0.055 -0.246 -0.275" shapeId="87" clipDistance="300" nodeId="321" castsShadows="true" receiveShadows="true" materialIds="6,3"/>
+            <TransformGroup name="rowUnit_04_coulterSpringRef" translation="0 0.12 -0.235" nodeId="322"/>
+          </Shape>
+          <Shape name="rowUnit_04_coulterMount" translation="0.045 0.85 0.175" shapeId="88" clipDistance="300" nodeId="323" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <Shape name="rowUnit_04_coulterSpring" translation="0.045 0.62 0.125" rotation="-0 180 -0" shapeId="89" clipDistance="300" nodeId="324" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <TransformGroup name="rowUnit_04_shearBolt" visibility="false" nodeId="325">
+            <Shape name="rowUnit_04_shankSB_mrd" translation="0 0.6 -0.51" shapeId="90" visibility="false" clipDistance="300" nodeId="326" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_04_shankSB_noTill" translation="0 0.6 -0.51" shapeId="91" visibility="false" clipDistance="300" nodeId="327" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_04_shankSB_parabolic" translation="0 0.6 -0.51" shapeId="92" clipDistance="300" nodeId="328" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_04_shearMount" translation="0 0.6 -0.55" shapeId="93" clipDistance="300" nodeId="329" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          </TransformGroup>
+          <TransformGroup name="rowUnit_04_springReset" nodeId="330">
+            <Shape name="rowUnit_04_mount" translation="0 0.85 -0.35" shapeId="94" clipDistance="300" nodeId="331" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_04_spring_L" translation="0.05 0.26 -0.33" rotation="90 -0 0" shapeId="95" clipDistance="300" nodeId="332" castsShadows="true" receiveShadows="true" materialIds="3"/>
+              <Shape name="rowUnit_04_spring_R" translation="-0.05 0.26 -0.33" rotation="90 -0 0" shapeId="96" clipDistance="300" nodeId="333" castsShadows="true" receiveShadows="true" materialIds="3"/>
+            </Shape>
+            <Shape name="rowUnit_04_shank" translation="0 0.6 -0.51" shapeId="97" clipDistance="300" nodeId="334" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_04_rod_L" translation="0.05 0.06 -0.17" shapeId="98" clipDistance="300" nodeId="335" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_04_rod_R" translation="-0.05 0.06 -0.17" shapeId="99" clipDistance="300" nodeId="336" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_04_shank_mrd" shapeId="100" visibility="false" clipDistance="300" nodeId="337" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_04_shank_noTill" shapeId="101" visibility="false" clipDistance="300" nodeId="338" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_04_shank_parabolic" shapeId="102" clipDistance="300" nodeId="339" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <TransformGroup name="rowUnit_04_springRef_L" translation="0.05 0.06 -0.17" nodeId="340"/>
+              <TransformGroup name="rowUnit_04_springRef_R" translation="-0.05 0.06 -0.17" nodeId="341"/>
+            </Shape>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="rowUnit_05" translation="0.762 0 0" nodeId="342">
+          <Shape name="rowUnit_05_coulterArm" translation="0.045 0.5 0.175" shapeId="103" clipDistance="300" nodeId="343" castsShadows="true" receiveShadows="true" materialIds="3,6">
+            <Shape name="rowUnit_05_coulter" translation="-0.055 -0.246 -0.275" shapeId="104" clipDistance="300" nodeId="344" castsShadows="true" receiveShadows="true" materialIds="6,3"/>
+            <TransformGroup name="rowUnit_05_coulterSpringRef" translation="0 0.12 -0.235" nodeId="345"/>
+          </Shape>
+          <Shape name="rowUnit_05_coulterMount" translation="0.045 0.85 0.175" shapeId="105" clipDistance="300" nodeId="346" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <Shape name="rowUnit_05_coulterSpring" translation="0.045 0.62 0.125" rotation="-0 180 -0" shapeId="106" clipDistance="300" nodeId="347" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <TransformGroup name="rowUnit_05_shearBolt" visibility="false" nodeId="348">
+            <Shape name="rowUnit_05_shankSB_mrd" translation="0 0.6 -0.51" shapeId="107" visibility="false" clipDistance="300" nodeId="349" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_05_shankSB_noTill" translation="0 0.6 -0.51" shapeId="108" visibility="false" clipDistance="300" nodeId="350" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_05_shankSB_parabolic" translation="0 0.6 -0.51" shapeId="109" clipDistance="300" nodeId="351" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_05_shearMount" translation="0 0.6 -0.55" shapeId="110" clipDistance="300" nodeId="352" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          </TransformGroup>
+          <TransformGroup name="rowUnit_05_springReset" nodeId="353">
+            <Shape name="rowUnit_05_mount" translation="0 0.85 -0.35" shapeId="111" clipDistance="300" nodeId="354" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_05_spring_L" translation="0.05 0.26 -0.33" rotation="90 -0 0" shapeId="112" clipDistance="300" nodeId="355" castsShadows="true" receiveShadows="true" materialIds="3"/>
+              <Shape name="rowUnit_05_spring_R" translation="-0.05 0.26 -0.33" rotation="90 -0 0" shapeId="113" clipDistance="300" nodeId="356" castsShadows="true" receiveShadows="true" materialIds="3"/>
+            </Shape>
+            <Shape name="rowUnit_05_shank" translation="0 0.6 -0.51" shapeId="114" clipDistance="300" nodeId="357" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_05_rod_L" translation="0.05 0.06 -0.17" shapeId="115" clipDistance="300" nodeId="358" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_05_rod_R" translation="-0.05 0.06 -0.17" shapeId="116" clipDistance="300" nodeId="359" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_05_shank_mrd" shapeId="117" visibility="false" clipDistance="300" nodeId="360" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_05_shank_noTill" shapeId="118" visibility="false" clipDistance="300" nodeId="361" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_05_shank_parabolic" shapeId="119" clipDistance="300" nodeId="362" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <TransformGroup name="rowUnit_05_springRef_L" translation="0.05 0.06 -0.17" nodeId="363"/>
+              <TransformGroup name="rowUnit_05_springRef_R" translation="-0.05 0.06 -0.17" nodeId="364"/>
+            </Shape>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="rowUnit_06" translation="1.524 0 0" nodeId="365">
+          <Shape name="rowUnit_06_coulterArm" translation="0.045 0.5 0.175" shapeId="120" clipDistance="300" nodeId="366" castsShadows="true" receiveShadows="true" materialIds="3,6">
+            <Shape name="rowUnit_06_coulter" translation="-0.0549999 -0.246 -0.275" shapeId="121" clipDistance="300" nodeId="367" castsShadows="true" receiveShadows="true" materialIds="6,3"/>
+            <TransformGroup name="rowUnit_06_coulterSpringRef" translation="0 0.12 -0.235" nodeId="368"/>
+          </Shape>
+          <Shape name="rowUnit_06_coulterMount" translation="0.045 0.85 0.175" shapeId="122" clipDistance="300" nodeId="369" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <Shape name="rowUnit_06_coulterSpring" translation="0.045 0.62 0.125" rotation="-0 180 -0" shapeId="123" clipDistance="300" nodeId="370" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <TransformGroup name="rowUnit_06_shearBolt" visibility="false" nodeId="371">
+            <Shape name="rowUnit_06_shankSB_mrd" translation="0 0.6 -0.51" shapeId="124" visibility="false" clipDistance="300" nodeId="372" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_06_shankSB_noTill" translation="0 0.6 -0.51" shapeId="125" visibility="false" clipDistance="300" nodeId="373" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_06_shankSB_parabolic" translation="0 0.6 -0.51" shapeId="126" clipDistance="300" nodeId="374" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_06_shearMount" translation="0 0.6 -0.55" shapeId="127" clipDistance="300" nodeId="375" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          </TransformGroup>
+          <TransformGroup name="rowUnit_06_springReset" nodeId="376">
+            <Shape name="rowUnit_06_mount" translation="0 0.85 -0.35" shapeId="128" clipDistance="300" nodeId="377" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_06_spring_L" translation="0.05 0.26 -0.33" rotation="90 -0 0" shapeId="129" clipDistance="300" nodeId="378" castsShadows="true" receiveShadows="true" materialIds="3"/>
+              <Shape name="rowUnit_06_spring_R" translation="-0.0500001 0.26 -0.33" rotation="90 -0 0" shapeId="130" clipDistance="300" nodeId="379" castsShadows="true" receiveShadows="true" materialIds="3"/>
+            </Shape>
+            <Shape name="rowUnit_06_shank" translation="0 0.6 -0.51" shapeId="131" clipDistance="300" nodeId="380" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_06_rod_L" translation="0.05 0.06 -0.17" shapeId="132" clipDistance="300" nodeId="381" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_06_rod_R" translation="-0.0500001 0.06 -0.17" shapeId="133" clipDistance="300" nodeId="382" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_06_shank_mrd" shapeId="134" visibility="false" clipDistance="300" nodeId="383" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_06_shank_noTill" shapeId="135" visibility="false" clipDistance="300" nodeId="384" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_06_shank_parabolic" shapeId="136" clipDistance="300" nodeId="385" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <TransformGroup name="rowUnit_06_springRef_L" translation="0.05 0.06 -0.17" nodeId="386"/>
+              <TransformGroup name="rowUnit_06_springRef_R" translation="-0.0500001 0.06 -0.17" nodeId="387"/>
+            </Shape>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="rowUnit_07" translation="2.286 0 0" nodeId="388">
+          <Shape name="rowUnit_07_coulterArm" translation="0.0450001 0.5 0.175" shapeId="137" clipDistance="300" nodeId="389" castsShadows="true" receiveShadows="true" materialIds="3,6">
+            <Shape name="rowUnit_07_coulter" translation="-0.0550001 -0.246 -0.275" shapeId="138" clipDistance="300" nodeId="390" castsShadows="true" receiveShadows="true" materialIds="6,3"/>
+            <TransformGroup name="rowUnit_07_coulterSpringRef" translation="0 0.12 -0.235" nodeId="391"/>
+          </Shape>
+          <Shape name="rowUnit_07_coulterMount" translation="0.0450001 0.85 0.175" shapeId="139" clipDistance="300" nodeId="392" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <Shape name="rowUnit_07_coulterSpring" translation="0.0450001 0.62 0.125" rotation="-0 180 -0" shapeId="140" clipDistance="300" nodeId="393" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          <TransformGroup name="rowUnit_07_shearBolt" visibility="false" nodeId="394">
+            <Shape name="rowUnit_07_shankSB_mrd" translation="0 0.6 -0.51" shapeId="141" visibility="false" clipDistance="300" nodeId="395" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_07_shankSB_noTill" translation="0 0.6 -0.51" shapeId="142" visibility="false" clipDistance="300" nodeId="396" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_07_shankSB_parabolic" translation="0 0.6 -0.51" shapeId="143" clipDistance="300" nodeId="397" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+            <Shape name="rowUnit_07_shearMount" translation="0 0.6 -0.55" shapeId="144" clipDistance="300" nodeId="398" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+          </TransformGroup>
+          <TransformGroup name="rowUnit_07_springReset" nodeId="399">
+            <Shape name="rowUnit_07_mount" translation="0 0.85 -0.35" shapeId="145" clipDistance="300" nodeId="400" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_07_spring_L" translation="0.05 0.26 -0.33" rotation="90 -0 0" shapeId="146" clipDistance="300" nodeId="401" castsShadows="true" receiveShadows="true" materialIds="3"/>
+              <Shape name="rowUnit_07_spring_R" translation="-0.05 0.26 -0.33" rotation="90 -0 0" shapeId="147" clipDistance="300" nodeId="402" castsShadows="true" receiveShadows="true" materialIds="3"/>
+            </Shape>
+            <Shape name="rowUnit_07_shank" translation="0 0.6 -0.51" shapeId="148" clipDistance="300" nodeId="403" castsShadows="true" receiveShadows="true" materialIds="3,6">
+              <Shape name="rowUnit_07_rod_L" translation="0.0500002 0.06 -0.17" shapeId="149" clipDistance="300" nodeId="404" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_07_rod_R" translation="-0.0499997 0.06 -0.17" shapeId="150" clipDistance="300" nodeId="405" castsShadows="true" receiveShadows="true" materialIds="6"/>
+              <Shape name="rowUnit_07_shank_mrd" shapeId="151" visibility="false" clipDistance="300" nodeId="406" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_07_shank_noTill" shapeId="152" visibility="false" clipDistance="300" nodeId="407" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <Shape name="rowUnit_07_shank_parabolic" shapeId="153" clipDistance="300" nodeId="408" castsShadows="true" receiveShadows="true" materialIds="3,6"/>
+              <TransformGroup name="rowUnit_07_springRef_L" translation="0.0500002 0.06 -0.17" nodeId="409"/>
+              <TransformGroup name="rowUnit_07_springRef_R" translation="-0.0499997 0.06 -0.17" nodeId="410"/>
+            </Shape>
+          </TransformGroup>
+        </TransformGroup>
+        <Shape name="smvSign" translation="0.3 0.85 -0.514" shapeId="154" clipDistance="300" nodeId="411" castsShadows="true" receiveShadows="true" materialIds="15,16,17,6,3"/>
+      </TransformGroup>
+      <TransformGroup name="workAreas" nodeId="412">
+        <TransformGroup name="testArea_height" translation="2.667 0 -0.87" nodeId="413"/>
+        <TransformGroup name="testArea_start" translation="2.667 0 -0.62" nodeId="414"/>
+        <TransformGroup name="testArea_width" translation="-2.667 0 -0.62" nodeId="415"/>
+        <TransformGroup name="workArea_height" translation="2.667 0 -0.62" nodeId="416"/>
+        <TransformGroup name="workArea_start" translation="2.667 0 -0.38" nodeId="417"/>
+        <TransformGroup name="workArea_width" translation="-2.667 0 -0.38" nodeId="418"/>
+      </TransformGroup>
+    </Shape>
+  </Scene>
+
+</i3D>

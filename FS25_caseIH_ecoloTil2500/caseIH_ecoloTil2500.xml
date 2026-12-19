@@ -1,0 +1,734 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<vehicle type="cultivator" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/vehicle.xsd">
+    <annotation>SWR Entertainment - Case IH Ecolo-Til 2500 (rigid, 7 shank)</annotation>
+
+    <storeData>
+        <name>Ecolo-Til 2500</name>
+        <specs>
+            <neededPower>210</neededPower>
+            <workingWidth>5.3</workingWidth>
+        </specs>
+        <functions>
+            <function>$l10n_function_subsoiler</function>
+        </functions>
+        <image>store/store_caseIH_ecoloTil2500.dds</image>
+        <price>32500</price>
+        <lifetime>600</lifetime>
+        <rotation>0</rotation>
+        <brand>CASEIH</brand>
+        <category>subsoilers</category>
+        <shopTranslationOffset>0 0 0</shopTranslationOffset>
+        <shopRotationOffset>0 0 0</shopRotationOffset>
+    </storeData>
+
+    <base>
+        <typeDesc>$l10n_typeDesc_cultivator</typeDesc>
+        <filename>caseIH_ecoloTil2500.i3d</filename>
+        <size width="5.6" length="1.9" height="1.9" lengthOffset="0"/>
+        <speedLimit value="12"/>
+        <components>
+            <component centerOfMass="0 0.8 0" solverIterationCount="10" mass="1750"/>
+        </components>
+        <schemaOverlay attacherJointPosition="0 0" name="IMPLEMENT"/>
+        <mapHotspot type="TOOL"/>
+    </base>
+
+    <designConfigurations title="$l10n_swr_configuration_shankType">
+        <designConfiguration name="Parabolic" price="0">
+            <objectChange node="rowUnit_01_shank_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_01_shankSB_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_01_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_01_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_01_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_01_shankSB_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shank_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_02_shankSB_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_02_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shankSB_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shank_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_03_shankSB_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_03_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shankSB_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shank_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_04_shankSB_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_04_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shankSB_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shank_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_05_shankSB_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_05_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shankSB_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shank_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_06_shankSB_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_06_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shankSB_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shank_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_07_shankSB_parabolic" visibilityActive="true"/>
+            <objectChange node="rowUnit_07_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shankSB_noTill" visibilityActive="false"/>
+        </designConfiguration>
+        <designConfiguration name="MRD" price="1200">
+            <objectChange node="rowUnit_01_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_01_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_01_shank_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_01_shankSB_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_01_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_01_shankSB_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shank_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_02_shankSB_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_02_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shankSB_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shank_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_03_shankSB_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_03_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shankSB_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shank_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_04_shankSB_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_04_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shankSB_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shank_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_05_shankSB_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_05_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shankSB_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shank_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_06_shankSB_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_06_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shankSB_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shank_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_07_shankSB_mrd" visibilityActive="true"/>
+            <objectChange node="rowUnit_07_shank_noTill" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shankSB_noTill" visibilityActive="false"/>
+        </designConfiguration>
+        <designConfiguration name="No-Till" price="800">
+            <objectChange node="rowUnit_01_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_01_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_01_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_01_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_01_shank_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_01_shankSB_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_02_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shank_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_02_shankSB_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_03_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shank_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_03_shankSB_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_04_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shank_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_04_shankSB_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_05_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shank_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_05_shankSB_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_06_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shank_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_06_shankSB_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_07_shank_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shankSB_parabolic" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shank_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shankSB_mrd" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shank_noTill" visibilityActive="true"/>
+            <objectChange node="rowUnit_07_shankSB_noTill" visibilityActive="true"/>
+        </designConfiguration>
+    </designConfigurations>
+
+    <design2Configurations title="$l10n_swr_configuration_shankSpacing">
+        <design2Configuration name="30 in" workingWidth="5.33" price="0">
+            <objectChange node="frame_beams_30" visibilityActive="true"/>
+            <objectChange node="frame_beams_36" visibilityActive="false"/>
+            <objectChange node="frame_beams_38" visibilityActive="false"/>
+            <objectChange node="frame_beams_40" visibilityActive="false"/>
+            <objectChange node="rowUnit_01" translationActive="-2.286 0 0"/>
+            <objectChange node="rowUnit_02" translationActive="-1.524 0 0"/>
+            <objectChange node="rowUnit_03" translationActive="-0.762 0 0"/>
+            <objectChange node="rowUnit_04" translationActive="0 0 0"/>
+            <objectChange node="rowUnit_05" translationActive="0.762 0 0"/>
+            <objectChange node="rowUnit_06" translationActive="1.524 0 0"/>
+            <objectChange node="rowUnit_07" translationActive="2.286 0 0"/>
+            <objectChange node="side_L" translationActive="0 0 0"/>
+            <objectChange node="side_R" translationActive="0 0 0"/>
+            <objectChange node="gaugeWheel_L" translationActive="1.905 0 0"/>
+            <objectChange node="gaugeWheel_R" translationActive="-1.905 0 0"/>
+            <objectChange node="parkingStand_L" translationActive="1.143 0 0"/>
+            <objectChange node="parkingStand_R" translationActive="-1.143 0 0"/>
+            <objectChange node="workArea_start" translationActive="2.667 0 -0.38"/>
+            <objectChange node="workArea_width" translationActive="-2.667 0 -0.38"/>
+            <objectChange node="workArea_height" translationActive="2.667 0 -0.62"/>
+            <objectChange node="testArea_start" translationActive="2.667 0 -0.62"/>
+            <objectChange node="testArea_width" translationActive="-2.667 0 -0.62"/>
+            <objectChange node="testArea_height" translationActive="2.667 0 -0.87"/>
+            <objectChange node="aiMarker_left" translationActive="2.667 0 -0.38"/>
+            <objectChange node="aiMarker_right" translationActive="-2.667 0 -0.38"/>
+            <objectChange node="aiMarker_back" translationActive="2.667 0 -0.62"/>
+        </design2Configuration>
+        <design2Configuration name="36 in" workingWidth="6.40" price="900">
+            <objectChange node="frame_beams_30" visibilityActive="false"/>
+            <objectChange node="frame_beams_36" visibilityActive="true"/>
+            <objectChange node="frame_beams_38" visibilityActive="false"/>
+            <objectChange node="frame_beams_40" visibilityActive="false"/>
+            <objectChange node="rowUnit_01" translationActive="-2.7432 0 0"/>
+            <objectChange node="rowUnit_02" translationActive="-1.8288 0 0"/>
+            <objectChange node="rowUnit_03" translationActive="-0.9144 0 0"/>
+            <objectChange node="rowUnit_04" translationActive="0 0 0"/>
+            <objectChange node="rowUnit_05" translationActive="0.9144 0 0"/>
+            <objectChange node="rowUnit_06" translationActive="1.8288 0 0"/>
+            <objectChange node="rowUnit_07" translationActive="2.7432 0 0"/>
+            <objectChange node="side_L" translationActive="0.4572 0 0"/>
+            <objectChange node="side_R" translationActive="-0.4572 0 0"/>
+            <objectChange node="gaugeWheel_L" translationActive="2.286 0 0"/>
+            <objectChange node="gaugeWheel_R" translationActive="-2.286 0 0"/>
+            <objectChange node="parkingStand_L" translationActive="1.3716 0 0"/>
+            <objectChange node="parkingStand_R" translationActive="-1.3716 0 0"/>
+            <objectChange node="workArea_start" translationActive="3.2004 0 -0.38"/>
+            <objectChange node="workArea_width" translationActive="-3.2004 0 -0.38"/>
+            <objectChange node="workArea_height" translationActive="3.2004 0 -0.62"/>
+            <objectChange node="testArea_start" translationActive="3.2004 0 -0.62"/>
+            <objectChange node="testArea_width" translationActive="-3.2004 0 -0.62"/>
+            <objectChange node="testArea_height" translationActive="3.2004 0 -0.87"/>
+            <objectChange node="aiMarker_left" translationActive="3.2004 0 -0.38"/>
+            <objectChange node="aiMarker_right" translationActive="-3.2004 0 -0.38"/>
+            <objectChange node="aiMarker_back" translationActive="3.2004 0 -0.62"/>
+        </design2Configuration>
+        <design2Configuration name="38 in" workingWidth="6.76" price="1300">
+            <objectChange node="frame_beams_30" visibilityActive="false"/>
+            <objectChange node="frame_beams_36" visibilityActive="false"/>
+            <objectChange node="frame_beams_38" visibilityActive="true"/>
+            <objectChange node="frame_beams_40" visibilityActive="false"/>
+            <objectChange node="rowUnit_01" translationActive="-2.8956 0 0"/>
+            <objectChange node="rowUnit_02" translationActive="-1.9304 0 0"/>
+            <objectChange node="rowUnit_03" translationActive="-0.9652 0 0"/>
+            <objectChange node="rowUnit_04" translationActive="0 0 0"/>
+            <objectChange node="rowUnit_05" translationActive="0.9652 0 0"/>
+            <objectChange node="rowUnit_06" translationActive="1.9304 0 0"/>
+            <objectChange node="rowUnit_07" translationActive="2.8956 0 0"/>
+            <objectChange node="side_L" translationActive="0.6096 0 0"/>
+            <objectChange node="side_R" translationActive="-0.6096 0 0"/>
+            <objectChange node="gaugeWheel_L" translationActive="2.413 0 0"/>
+            <objectChange node="gaugeWheel_R" translationActive="-2.413 0 0"/>
+            <objectChange node="parkingStand_L" translationActive="1.4478 0 0"/>
+            <objectChange node="parkingStand_R" translationActive="-1.4478 0 0"/>
+            <objectChange node="workArea_start" translationActive="3.3782 0 -0.38"/>
+            <objectChange node="workArea_width" translationActive="-3.3782 0 -0.38"/>
+            <objectChange node="workArea_height" translationActive="3.3782 0 -0.62"/>
+            <objectChange node="testArea_start" translationActive="3.3782 0 -0.62"/>
+            <objectChange node="testArea_width" translationActive="-3.3782 0 -0.62"/>
+            <objectChange node="testArea_height" translationActive="3.3782 0 -0.87"/>
+            <objectChange node="aiMarker_left" translationActive="3.3782 0 -0.38"/>
+            <objectChange node="aiMarker_right" translationActive="-3.3782 0 -0.38"/>
+            <objectChange node="aiMarker_back" translationActive="3.3782 0 -0.62"/>
+        </design2Configuration>
+        <design2Configuration name="40 in" workingWidth="7.11" price="1700">
+            <objectChange node="frame_beams_30" visibilityActive="false"/>
+            <objectChange node="frame_beams_36" visibilityActive="false"/>
+            <objectChange node="frame_beams_38" visibilityActive="false"/>
+            <objectChange node="frame_beams_40" visibilityActive="true"/>
+            <objectChange node="rowUnit_01" translationActive="-3.048 0 0"/>
+            <objectChange node="rowUnit_02" translationActive="-2.032 0 0"/>
+            <objectChange node="rowUnit_03" translationActive="-1.016 0 0"/>
+            <objectChange node="rowUnit_04" translationActive="0 0 0"/>
+            <objectChange node="rowUnit_05" translationActive="1.016 0 0"/>
+            <objectChange node="rowUnit_06" translationActive="2.032 0 0"/>
+            <objectChange node="rowUnit_07" translationActive="3.048 0 0"/>
+            <objectChange node="side_L" translationActive="0.762 0 0"/>
+            <objectChange node="side_R" translationActive="-0.762 0 0"/>
+            <objectChange node="gaugeWheel_L" translationActive="2.54 0 0"/>
+            <objectChange node="gaugeWheel_R" translationActive="-2.54 0 0"/>
+            <objectChange node="parkingStand_L" translationActive="1.524 0 0"/>
+            <objectChange node="parkingStand_R" translationActive="-1.524 0 0"/>
+            <objectChange node="workArea_start" translationActive="3.556 0 -0.38"/>
+            <objectChange node="workArea_width" translationActive="-3.556 0 -0.38"/>
+            <objectChange node="workArea_height" translationActive="3.556 0 -0.62"/>
+            <objectChange node="testArea_start" translationActive="3.556 0 -0.62"/>
+            <objectChange node="testArea_width" translationActive="-3.556 0 -0.62"/>
+            <objectChange node="testArea_height" translationActive="3.556 0 -0.87"/>
+            <objectChange node="aiMarker_left" translationActive="3.556 0 -0.38"/>
+            <objectChange node="aiMarker_right" translationActive="-3.556 0 -0.38"/>
+            <objectChange node="aiMarker_back" translationActive="3.556 0 -0.62"/>
+        </design2Configuration>
+    </design2Configurations>
+
+    <design3Configurations title="$l10n_swr_configuration_shankMount">
+        <design3Configuration name="$l10n_swr_springReset" price="0">
+            <objectChange node="rowUnit_01_springReset" visibilityActive="true"/>
+            <objectChange node="rowUnit_01_shearBolt" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_springReset" visibilityActive="true"/>
+            <objectChange node="rowUnit_02_shearBolt" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_springReset" visibilityActive="true"/>
+            <objectChange node="rowUnit_03_shearBolt" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_springReset" visibilityActive="true"/>
+            <objectChange node="rowUnit_04_shearBolt" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_springReset" visibilityActive="true"/>
+            <objectChange node="rowUnit_05_shearBolt" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_springReset" visibilityActive="true"/>
+            <objectChange node="rowUnit_06_shearBolt" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_springReset" visibilityActive="true"/>
+            <objectChange node="rowUnit_07_shearBolt" visibilityActive="false"/>
+        </design3Configuration>
+        <design3Configuration name="$l10n_swr_shearBolt" price="-1500">
+            <objectChange node="rowUnit_01_springReset" visibilityActive="false"/>
+            <objectChange node="rowUnit_01_shearBolt" visibilityActive="true"/>
+            <objectChange node="rowUnit_02_springReset" visibilityActive="false"/>
+            <objectChange node="rowUnit_02_shearBolt" visibilityActive="true"/>
+            <objectChange node="rowUnit_03_springReset" visibilityActive="false"/>
+            <objectChange node="rowUnit_03_shearBolt" visibilityActive="true"/>
+            <objectChange node="rowUnit_04_springReset" visibilityActive="false"/>
+            <objectChange node="rowUnit_04_shearBolt" visibilityActive="true"/>
+            <objectChange node="rowUnit_05_springReset" visibilityActive="false"/>
+            <objectChange node="rowUnit_05_shearBolt" visibilityActive="true"/>
+            <objectChange node="rowUnit_06_springReset" visibilityActive="false"/>
+            <objectChange node="rowUnit_06_shearBolt" visibilityActive="true"/>
+            <objectChange node="rowUnit_07_springReset" visibilityActive="false"/>
+            <objectChange node="rowUnit_07_shearBolt" visibilityActive="true"/>
+        </design3Configuration>
+    </design3Configurations>
+
+    <design4Configurations title="$l10n_swr_configuration_workLights">
+        <design4Configuration name="$l10n_configuration_valueNo" price="0">
+            <objectChange node="config_workLights_rear" visibilityActive="false"/>
+            <objectChange node="workLights_side_L" visibilityActive="false"/>
+            <objectChange node="workLights_side_R" visibilityActive="false"/>
+        </design4Configuration>
+        <design4Configuration name="$l10n_swr_workLightsRear" price="450">
+            <objectChange node="config_workLights_rear" visibilityActive="true"/>
+            <objectChange node="workLights_side_L" visibilityActive="false"/>
+            <objectChange node="workLights_side_R" visibilityActive="false"/>
+        </design4Configuration>
+        <design4Configuration name="$l10n_swr_workLightsSide" price="450">
+            <objectChange node="config_workLights_rear" visibilityActive="false"/>
+            <objectChange node="workLights_side_L" visibilityActive="true"/>
+            <objectChange node="workLights_side_R" visibilityActive="true"/>
+        </design4Configuration>
+        <design4Configuration name="$l10n_swr_workLightsBoth" price="850">
+            <objectChange node="config_workLights_rear" visibilityActive="true"/>
+            <objectChange node="workLights_side_L" visibilityActive="true"/>
+            <objectChange node="workLights_side_R" visibilityActive="true"/>
+        </design4Configuration>
+    </design4Configurations>
+
+    <attachable>
+        <inputAttacherJoints>
+            <inputAttacherJoint node="attacherJoint" jointType="implement" topReferenceNode="topReferenceNode" allowsLowering="true" lowerRotLimitScale="0.025 0 0.2" upperRotationOffset="10" lowerRotationOffset="-2" rotLimitThreshold="0.88" transLimitThreshold="0.88">
+                <distanceToGround lower="0.32" upper="1.05"/>
+                <bottomArm categories="3" ballType="1"/>
+            </inputAttacherJoint>
+        </inputAttacherJoints>
+        <support animationName="moveSupport" delayedOnAttach="false" delayedOnLoad="false"/>
+    </attachable>
+
+    <connectionHoses>
+        <hose inputAttacherJointIndices="1" type="electric" node="connectionHose_electric" length="1.6" diameter="0.012"/>
+    </connectionHoses>
+
+    <powerConsumer neededMinPtoPower="0" neededMaxPtoPower="0" forceNode="ecoloTil2500_main" maxForce="38"/>
+
+    <groundReferenceNodes>
+        <groundReferenceNode node="groundReferenceNode_01" forceFactor="1" threshold="0.2" chargeValue="1"/>
+        <groundReferenceNode node="groundReferenceNode_02" forceFactor="1" threshold="0.2" chargeValue="1"/>
+        <groundReferenceNode node="groundReferenceNode_03" forceFactor="1" threshold="0.2" chargeValue="1"/>
+    </groundReferenceNodes>
+
+    <workAreas>
+        <workArea type="cultivator" functionName="processCultivatorArea">
+            <area startNode="workArea_start" widthNode="workArea_width" heightNode="workArea_height"/>
+            <testArea startNode="testArea_start" widthNode="testArea_width" heightNode="testArea_height"/>
+            <groundReferenceNode index="2"/>
+            <onlyActiveWhenLowered value="true"/>
+        </workArea>
+    </workAreas>
+
+    <speedRotatingParts>
+        <speedRotatingPart node="rowUnit_01_coulter" radius="0.254" onlyActiveWhenLowered="true"/>
+        <speedRotatingPart node="rowUnit_02_coulter" radius="0.254" onlyActiveWhenLowered="true"/>
+        <speedRotatingPart node="rowUnit_03_coulter" radius="0.254" onlyActiveWhenLowered="true"/>
+        <speedRotatingPart node="rowUnit_04_coulter" radius="0.254" onlyActiveWhenLowered="true"/>
+        <speedRotatingPart node="rowUnit_05_coulter" radius="0.254" onlyActiveWhenLowered="true"/>
+        <speedRotatingPart node="rowUnit_06_coulter" radius="0.254" onlyActiveWhenLowered="true"/>
+        <speedRotatingPart node="rowUnit_07_coulter" radius="0.254" onlyActiveWhenLowered="true"/>
+        <speedRotatingPart node="gaugeWheel_L_wheel" radius="0.30" onlyActiveWhenLowered="true"/>
+        <speedRotatingPart node="gaugeWheel_R_wheel" radius="0.30" onlyActiveWhenLowered="true"/>
+    </speedRotatingParts>
+
+    <randomlyMovingParts>
+        <randomlyMovingPart node="rowUnit_01_shank" rotAxis="1" rotMax="3" preset="CULTIVATOR" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_02_shank" rotAxis="1" rotMax="3" preset="CULTIVATOR" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_03_shank" rotAxis="1" rotMax="3" preset="CULTIVATOR" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_04_shank" rotAxis="1" rotMax="3" preset="CULTIVATOR" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_05_shank" rotAxis="1" rotMax="3" preset="CULTIVATOR" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_06_shank" rotAxis="1" rotMax="3" preset="CULTIVATOR" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_07_shank" rotAxis="1" rotMax="3" preset="CULTIVATOR" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_01_coulterArm" rotAxis="1" rotMax="4" preset="CULTIVATOR" speedScale="0.5" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_02_coulterArm" rotAxis="1" rotMax="4" preset="CULTIVATOR" speedScale="0.5" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_03_coulterArm" rotAxis="1" rotMax="4" preset="CULTIVATOR" speedScale="0.5" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_04_coulterArm" rotAxis="1" rotMax="4" preset="CULTIVATOR" speedScale="0.5" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_05_coulterArm" rotAxis="1" rotMax="4" preset="CULTIVATOR" speedScale="0.5" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_06_coulterArm" rotAxis="1" rotMax="4" preset="CULTIVATOR" speedScale="0.5" refNodeIndex="2" isSpeedDependent="true"/>
+        <randomlyMovingPart node="rowUnit_07_coulterArm" rotAxis="1" rotMax="4" preset="CULTIVATOR" speedScale="0.5" refNodeIndex="2" isSpeedDependent="true"/>
+    </randomlyMovingParts>
+
+    <animations>
+        <animation name="moveSupport">
+            <part node="parkingStand_L_leg" startTime="0" endTime="1.2" startTrans="1.143 1.15 0.45" endTrans="1.143 0.7 0.45"/>
+            <part node="parkingStand_R_leg" startTime="0" endTime="1.2" startTrans="-1.143 1.15 0.45" endTrans="-1.143 0.7 0.45"/>
+            <part node="support_col_front" startTime="1.1" endTime="1.2" startTrans="0 0.63 0.45" endTrans="0 0.03 0.45"/>
+            <part node="support_col_rear"  startTime="1.1" endTime="1.2" startTrans="0 0.63 -0.5" endTrans="0 0.03 -0.5"/>
+            <sound template="slideOpen" startTime="0.05" direction="1" volumeScale="1.5" pitchScale="1.5" linkNode="ecoloTil2500_main"/>
+            <sound template="clackVar6" startTime="1.15" direction="1" volumeScale="1.5" pitchScale="2" linkNode="ecoloTil2500_main"/>
+        </animation>
+    </animations>
+
+    <cylindered>
+        <movingParts>
+            <movingPart node="rowUnit_01_spring_L" referencePoint="rowUnit_01_springRef_L" referenceFrame="rowUnit_01_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_01_spring_R" referencePoint="rowUnit_01_springRef_R" referenceFrame="rowUnit_01_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_01_coulterSpring" referencePoint="rowUnit_01_coulterSpringRef" referenceFrame="rowUnit_01" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_02_spring_L" referencePoint="rowUnit_02_springRef_L" referenceFrame="rowUnit_02_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_02_spring_R" referencePoint="rowUnit_02_springRef_R" referenceFrame="rowUnit_02_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_02_coulterSpring" referencePoint="rowUnit_02_coulterSpringRef" referenceFrame="rowUnit_02" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_03_spring_L" referencePoint="rowUnit_03_springRef_L" referenceFrame="rowUnit_03_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_03_spring_R" referencePoint="rowUnit_03_springRef_R" referenceFrame="rowUnit_03_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_03_coulterSpring" referencePoint="rowUnit_03_coulterSpringRef" referenceFrame="rowUnit_03" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_04_spring_L" referencePoint="rowUnit_04_springRef_L" referenceFrame="rowUnit_04_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_04_spring_R" referencePoint="rowUnit_04_springRef_R" referenceFrame="rowUnit_04_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_04_coulterSpring" referencePoint="rowUnit_04_coulterSpringRef" referenceFrame="rowUnit_04" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_05_spring_L" referencePoint="rowUnit_05_springRef_L" referenceFrame="rowUnit_05_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_05_spring_R" referencePoint="rowUnit_05_springRef_R" referenceFrame="rowUnit_05_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_05_coulterSpring" referencePoint="rowUnit_05_coulterSpringRef" referenceFrame="rowUnit_05" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_06_spring_L" referencePoint="rowUnit_06_springRef_L" referenceFrame="rowUnit_06_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_06_spring_R" referencePoint="rowUnit_06_springRef_R" referenceFrame="rowUnit_06_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_06_coulterSpring" referencePoint="rowUnit_06_coulterSpringRef" referenceFrame="rowUnit_06" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_07_spring_L" referencePoint="rowUnit_07_springRef_L" referenceFrame="rowUnit_07_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_07_spring_R" referencePoint="rowUnit_07_springRef_R" referenceFrame="rowUnit_07_mount" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+            <movingPart node="rowUnit_07_coulterSpring" referencePoint="rowUnit_07_coulterSpringRef" referenceFrame="rowUnit_07" scaleZ="true" isActiveDirty="true" maxUpdateDistance="50"/>
+        </movingParts>
+    </cylindered>
+
+    <lights>
+        <realLights>
+            <high>
+                <light          node="realLight_backLight_L" lightTypes="0"/>
+                <light          node="realLight_backLight_R" lightTypes="0"/>
+                <brakeLight     node="realLight_backLight_L"/>
+                <brakeLight     node="realLight_backLight_R"/>
+                <turnLightLeft  node="realLight_turnLeft_rear"/>
+                <turnLightLeft  node="realLight_turnLeft_front"/>
+                <turnLightLeft  node="realLight_turnLeft_rearSide"/>
+                <turnLightLeft  node="realLight_turnLeft_side"/>
+                <turnLightRight node="realLight_turnRight_rear"/>
+                <turnLightRight node="realLight_turnRight_front"/>
+                <turnLightRight node="realLight_turnRight_rearSide"/>
+                <turnLightRight node="realLight_turnRight_side"/>
+                <light          node="realLight_workRear_01" lightTypes="2"/>
+                <light          node="realLight_workRear_02" lightTypes="2"/>
+                <light          node="realLight_workSide_01" lightTypes="2"/>
+                <light          node="realLight_workSide_02" lightTypes="2"/>
+            </high>
+        </realLights>
+    </lights>
+
+    <cultivator isSubsoiler="true" useDeepMode="false">
+        <sounds>
+            <work template="defaultPlowWork" linkNode="ecoloTil2500_main"/>
+        </sounds>
+        <directionNode node="ecoloTil2500_main"/>
+        <onlyActiveWhenLowered value="true"/>
+    </cultivator>
+
+    <ai>
+        <areaMarkers leftNode="aiMarker_left" rightNode="aiMarker_right" backNode="aiMarker_back"/>
+        <needsLowering value="true"/>
+        <agentAttachment useSize="true"/>
+        <collisionTrigger useSize="true"/>
+    </ai>
+
+    <foliageBending>
+        <bendingNode minX="-2.8" maxX="2.8" minZ="-1.0" maxZ="0.9" yOffset="0.6"/>
+    </foliageBending>
+
+    <wearable wearDuration="480" workMultiplier="5" fieldMultiplier="2"/>
+    <washable dirtDuration="90" washDuration="1" workMultiplier="4" fieldMultiplier="2"/>
+
+    <i3dMappings>
+        <i3dMapping id="ecoloTil2500_main" node="0>"/>
+        <i3dMapping id="ai" node="0>0"/>
+        <i3dMapping id="aiCollisionNode" node="0>0|0"/>
+        <i3dMapping id="aiMarker_back" node="0>0|1"/>
+        <i3dMapping id="aiMarker_left" node="0>0|2"/>
+        <i3dMapping id="aiMarker_right" node="0>0|3"/>
+        <i3dMapping id="sizeMarker_center" node="0>0|4"/>
+        <i3dMapping id="attachable" node="0>1"/>
+        <i3dMapping id="attacherJoint" node="0>1|0"/>
+        <i3dMapping id="connectionHose_electric" node="0>1|1"/>
+        <i3dMapping id="topReferenceNode" node="0>1|2"/>
+        <i3dMapping id="groundReferenceNodes" node="0>2"/>
+        <i3dMapping id="groundReferenceNode_01" node="0>2|0"/>
+        <i3dMapping id="groundReferenceNode_02" node="0>2|1"/>
+        <i3dMapping id="groundReferenceNode_03" node="0>2|2"/>
+        <i3dMapping id="lights" node="0>3"/>
+        <i3dMapping id="lightNodes" node="0>3|0"/>
+        <i3dMapping id="options" node="0>4"/>
+        <i3dMapping id="config_workLights_rear" node="0>4|0"/>
+        <i3dMapping id="realLight_workRear_01" node="0>4|0|0"/>
+        <i3dMapping id="realLight_workRear_02" node="0>4|0|1"/>
+        <i3dMapping id="staticLight_workRear" node="0>4|0|2"/>
+        <i3dMapping id="workLight_rear_housing" node="0>4|0|3"/>
+        <i3dMapping id="side_L" node="0>5"/>
+        <i3dMapping id="collision_wing_L" node="0>5|0"/>
+        <i3dMapping id="decal_ecoloTil_L" node="0>5|1"/>
+        <i3dMapping id="realLight_backLight_L" node="0>5|2"/>
+        <i3dMapping id="realLight_turnLeft_front" node="0>5|3"/>
+        <i3dMapping id="realLight_turnLeft_rear" node="0>5|4"/>
+        <i3dMapping id="realLight_turnLeft_rearSide" node="0>5|5"/>
+        <i3dMapping id="realLight_turnLeft_side" node="0>5|6"/>
+        <i3dMapping id="side_L_housing" node="0>5|7"/>
+        <i3dMapping id="staticLight_tailBrake_L" node="0>5|8"/>
+        <i3dMapping id="staticLight_turnLeft" node="0>5|9"/>
+        <i3dMapping id="workLights_side_L" node="0>5|10"/>
+        <i3dMapping id="realLight_workSide_02" node="0>5|10|0"/>
+        <i3dMapping id="staticLight_workSide_L" node="0>5|10|1"/>
+        <i3dMapping id="workLight_side_housing_L" node="0>5|10|2"/>
+        <i3dMapping id="side_R" node="0>6"/>
+        <i3dMapping id="collision_wing_R" node="0>6|0"/>
+        <i3dMapping id="decal_ecoloTil_R" node="0>6|1"/>
+        <i3dMapping id="realLight_backLight_R" node="0>6|2"/>
+        <i3dMapping id="realLight_turnRight_front" node="0>6|3"/>
+        <i3dMapping id="realLight_turnRight_rear" node="0>6|4"/>
+        <i3dMapping id="realLight_turnRight_rearSide" node="0>6|5"/>
+        <i3dMapping id="realLight_turnRight_side" node="0>6|6"/>
+        <i3dMapping id="side_R_housing" node="0>6|7"/>
+        <i3dMapping id="staticLight_tailBrake_R" node="0>6|8"/>
+        <i3dMapping id="staticLight_turnRight" node="0>6|9"/>
+        <i3dMapping id="workLights_side_R" node="0>6|10"/>
+        <i3dMapping id="realLight_workSide_01" node="0>6|10|0"/>
+        <i3dMapping id="staticLight_workSide_R" node="0>6|10|1"/>
+        <i3dMapping id="workLight_side_housing_R" node="0>6|10|2"/>
+        <i3dMapping id="support_col_front" node="0>7"/>
+        <i3dMapping id="support_col_rear" node="0>8"/>
+        <i3dMapping id="visuals" node="0>9"/>
+        <i3dMapping id="decal_caseIH_rear" node="0>9|0"/>
+        <i3dMapping id="frame" node="0>9|1"/>
+        <i3dMapping id="frame_beams_30" node="0>9|2"/>
+        <i3dMapping id="frame_beams_36" node="0>9|3"/>
+        <i3dMapping id="frame_beams_38" node="0>9|4"/>
+        <i3dMapping id="frame_beams_40" node="0>9|5"/>
+        <i3dMapping id="gaugeWheel_L" node="0>9|6"/>
+        <i3dMapping id="gaugeWheel_L_frame" node="0>9|6|0"/>
+        <i3dMapping id="gaugeWheel_L_repr" node="0>9|6|1"/>
+        <i3dMapping id="gaugeWheel_L_wheel" node="0>9|6|1|0"/>
+        <i3dMapping id="gaugeWheel_R" node="0>9|7"/>
+        <i3dMapping id="gaugeWheel_R_frame" node="0>9|7|0"/>
+        <i3dMapping id="gaugeWheel_R_repr" node="0>9|7|1"/>
+        <i3dMapping id="gaugeWheel_R_wheel" node="0>9|7|1|0"/>
+        <i3dMapping id="parkingStand_L" node="0>9|8"/>
+        <i3dMapping id="parkingStand_L_leg" node="0>9|8|0"/>
+        <i3dMapping id="parkingStand_L_mount" node="0>9|8|1"/>
+        <i3dMapping id="parkingStand_R" node="0>9|9"/>
+        <i3dMapping id="parkingStand_R_leg" node="0>9|9|0"/>
+        <i3dMapping id="parkingStand_R_mount" node="0>9|9|1"/>
+        <i3dMapping id="plugHolder" node="0>9|10"/>
+        <i3dMapping id="rowUnit_01" node="0>9|11"/>
+        <i3dMapping id="rowUnit_01_coulterArm" node="0>9|11|0"/>
+        <i3dMapping id="rowUnit_01_coulter" node="0>9|11|0|0"/>
+        <i3dMapping id="rowUnit_01_coulterSpringRef" node="0>9|11|0|1"/>
+        <i3dMapping id="rowUnit_01_coulterMount" node="0>9|11|1"/>
+        <i3dMapping id="rowUnit_01_coulterSpring" node="0>9|11|2"/>
+        <i3dMapping id="rowUnit_01_shearBolt" node="0>9|11|3"/>
+        <i3dMapping id="rowUnit_01_shankSB_mrd" node="0>9|11|3|0"/>
+        <i3dMapping id="rowUnit_01_shankSB_noTill" node="0>9|11|3|1"/>
+        <i3dMapping id="rowUnit_01_shankSB_parabolic" node="0>9|11|3|2"/>
+        <i3dMapping id="rowUnit_01_shearMount" node="0>9|11|3|3"/>
+        <i3dMapping id="rowUnit_01_springReset" node="0>9|11|4"/>
+        <i3dMapping id="rowUnit_01_mount" node="0>9|11|4|0"/>
+        <i3dMapping id="rowUnit_01_spring_L" node="0>9|11|4|0|0"/>
+        <i3dMapping id="rowUnit_01_spring_R" node="0>9|11|4|0|1"/>
+        <i3dMapping id="rowUnit_01_shank" node="0>9|11|4|1"/>
+        <i3dMapping id="rowUnit_01_rod_L" node="0>9|11|4|1|0"/>
+        <i3dMapping id="rowUnit_01_rod_R" node="0>9|11|4|1|1"/>
+        <i3dMapping id="rowUnit_01_shank_mrd" node="0>9|11|4|1|2"/>
+        <i3dMapping id="rowUnit_01_shank_noTill" node="0>9|11|4|1|3"/>
+        <i3dMapping id="rowUnit_01_shank_parabolic" node="0>9|11|4|1|4"/>
+        <i3dMapping id="rowUnit_01_springRef_L" node="0>9|11|4|1|5"/>
+        <i3dMapping id="rowUnit_01_springRef_R" node="0>9|11|4|1|6"/>
+        <i3dMapping id="rowUnit_02" node="0>9|12"/>
+        <i3dMapping id="rowUnit_02_coulterArm" node="0>9|12|0"/>
+        <i3dMapping id="rowUnit_02_coulter" node="0>9|12|0|0"/>
+        <i3dMapping id="rowUnit_02_coulterSpringRef" node="0>9|12|0|1"/>
+        <i3dMapping id="rowUnit_02_coulterMount" node="0>9|12|1"/>
+        <i3dMapping id="rowUnit_02_coulterSpring" node="0>9|12|2"/>
+        <i3dMapping id="rowUnit_02_shearBolt" node="0>9|12|3"/>
+        <i3dMapping id="rowUnit_02_shankSB_mrd" node="0>9|12|3|0"/>
+        <i3dMapping id="rowUnit_02_shankSB_noTill" node="0>9|12|3|1"/>
+        <i3dMapping id="rowUnit_02_shankSB_parabolic" node="0>9|12|3|2"/>
+        <i3dMapping id="rowUnit_02_shearMount" node="0>9|12|3|3"/>
+        <i3dMapping id="rowUnit_02_springReset" node="0>9|12|4"/>
+        <i3dMapping id="rowUnit_02_mount" node="0>9|12|4|0"/>
+        <i3dMapping id="rowUnit_02_spring_L" node="0>9|12|4|0|0"/>
+        <i3dMapping id="rowUnit_02_spring_R" node="0>9|12|4|0|1"/>
+        <i3dMapping id="rowUnit_02_shank" node="0>9|12|4|1"/>
+        <i3dMapping id="rowUnit_02_rod_L" node="0>9|12|4|1|0"/>
+        <i3dMapping id="rowUnit_02_rod_R" node="0>9|12|4|1|1"/>
+        <i3dMapping id="rowUnit_02_shank_mrd" node="0>9|12|4|1|2"/>
+        <i3dMapping id="rowUnit_02_shank_noTill" node="0>9|12|4|1|3"/>
+        <i3dMapping id="rowUnit_02_shank_parabolic" node="0>9|12|4|1|4"/>
+        <i3dMapping id="rowUnit_02_springRef_L" node="0>9|12|4|1|5"/>
+        <i3dMapping id="rowUnit_02_springRef_R" node="0>9|12|4|1|6"/>
+        <i3dMapping id="rowUnit_03" node="0>9|13"/>
+        <i3dMapping id="rowUnit_03_coulterArm" node="0>9|13|0"/>
+        <i3dMapping id="rowUnit_03_coulter" node="0>9|13|0|0"/>
+        <i3dMapping id="rowUnit_03_coulterSpringRef" node="0>9|13|0|1"/>
+        <i3dMapping id="rowUnit_03_coulterMount" node="0>9|13|1"/>
+        <i3dMapping id="rowUnit_03_coulterSpring" node="0>9|13|2"/>
+        <i3dMapping id="rowUnit_03_shearBolt" node="0>9|13|3"/>
+        <i3dMapping id="rowUnit_03_shankSB_mrd" node="0>9|13|3|0"/>
+        <i3dMapping id="rowUnit_03_shankSB_noTill" node="0>9|13|3|1"/>
+        <i3dMapping id="rowUnit_03_shankSB_parabolic" node="0>9|13|3|2"/>
+        <i3dMapping id="rowUnit_03_shearMount" node="0>9|13|3|3"/>
+        <i3dMapping id="rowUnit_03_springReset" node="0>9|13|4"/>
+        <i3dMapping id="rowUnit_03_mount" node="0>9|13|4|0"/>
+        <i3dMapping id="rowUnit_03_spring_L" node="0>9|13|4|0|0"/>
+        <i3dMapping id="rowUnit_03_spring_R" node="0>9|13|4|0|1"/>
+        <i3dMapping id="rowUnit_03_shank" node="0>9|13|4|1"/>
+        <i3dMapping id="rowUnit_03_rod_L" node="0>9|13|4|1|0"/>
+        <i3dMapping id="rowUnit_03_rod_R" node="0>9|13|4|1|1"/>
+        <i3dMapping id="rowUnit_03_shank_mrd" node="0>9|13|4|1|2"/>
+        <i3dMapping id="rowUnit_03_shank_noTill" node="0>9|13|4|1|3"/>
+        <i3dMapping id="rowUnit_03_shank_parabolic" node="0>9|13|4|1|4"/>
+        <i3dMapping id="rowUnit_03_springRef_L" node="0>9|13|4|1|5"/>
+        <i3dMapping id="rowUnit_03_springRef_R" node="0>9|13|4|1|6"/>
+        <i3dMapping id="rowUnit_04" node="0>9|14"/>
+        <i3dMapping id="rowUnit_04_coulterArm" node="0>9|14|0"/>
+        <i3dMapping id="rowUnit_04_coulter" node="0>9|14|0|0"/>
+        <i3dMapping id="rowUnit_04_coulterSpringRef" node="0>9|14|0|1"/>
+        <i3dMapping id="rowUnit_04_coulterMount" node="0>9|14|1"/>
+        <i3dMapping id="rowUnit_04_coulterSpring" node="0>9|14|2"/>
+        <i3dMapping id="rowUnit_04_shearBolt" node="0>9|14|3"/>
+        <i3dMapping id="rowUnit_04_shankSB_mrd" node="0>9|14|3|0"/>
+        <i3dMapping id="rowUnit_04_shankSB_noTill" node="0>9|14|3|1"/>
+        <i3dMapping id="rowUnit_04_shankSB_parabolic" node="0>9|14|3|2"/>
+        <i3dMapping id="rowUnit_04_shearMount" node="0>9|14|3|3"/>
+        <i3dMapping id="rowUnit_04_springReset" node="0>9|14|4"/>
+        <i3dMapping id="rowUnit_04_mount" node="0>9|14|4|0"/>
+        <i3dMapping id="rowUnit_04_spring_L" node="0>9|14|4|0|0"/>
+        <i3dMapping id="rowUnit_04_spring_R" node="0>9|14|4|0|1"/>
+        <i3dMapping id="rowUnit_04_shank" node="0>9|14|4|1"/>
+        <i3dMapping id="rowUnit_04_rod_L" node="0>9|14|4|1|0"/>
+        <i3dMapping id="rowUnit_04_rod_R" node="0>9|14|4|1|1"/>
+        <i3dMapping id="rowUnit_04_shank_mrd" node="0>9|14|4|1|2"/>
+        <i3dMapping id="rowUnit_04_shank_noTill" node="0>9|14|4|1|3"/>
+        <i3dMapping id="rowUnit_04_shank_parabolic" node="0>9|14|4|1|4"/>
+        <i3dMapping id="rowUnit_04_springRef_L" node="0>9|14|4|1|5"/>
+        <i3dMapping id="rowUnit_04_springRef_R" node="0>9|14|4|1|6"/>
+        <i3dMapping id="rowUnit_05" node="0>9|15"/>
+        <i3dMapping id="rowUnit_05_coulterArm" node="0>9|15|0"/>
+        <i3dMapping id="rowUnit_05_coulter" node="0>9|15|0|0"/>
+        <i3dMapping id="rowUnit_05_coulterSpringRef" node="0>9|15|0|1"/>
+        <i3dMapping id="rowUnit_05_coulterMount" node="0>9|15|1"/>
+        <i3dMapping id="rowUnit_05_coulterSpring" node="0>9|15|2"/>
+        <i3dMapping id="rowUnit_05_shearBolt" node="0>9|15|3"/>
+        <i3dMapping id="rowUnit_05_shankSB_mrd" node="0>9|15|3|0"/>
+        <i3dMapping id="rowUnit_05_shankSB_noTill" node="0>9|15|3|1"/>
+        <i3dMapping id="rowUnit_05_shankSB_parabolic" node="0>9|15|3|2"/>
+        <i3dMapping id="rowUnit_05_shearMount" node="0>9|15|3|3"/>
+        <i3dMapping id="rowUnit_05_springReset" node="0>9|15|4"/>
+        <i3dMapping id="rowUnit_05_mount" node="0>9|15|4|0"/>
+        <i3dMapping id="rowUnit_05_spring_L" node="0>9|15|4|0|0"/>
+        <i3dMapping id="rowUnit_05_spring_R" node="0>9|15|4|0|1"/>
+        <i3dMapping id="rowUnit_05_shank" node="0>9|15|4|1"/>
+        <i3dMapping id="rowUnit_05_rod_L" node="0>9|15|4|1|0"/>
+        <i3dMapping id="rowUnit_05_rod_R" node="0>9|15|4|1|1"/>
+        <i3dMapping id="rowUnit_05_shank_mrd" node="0>9|15|4|1|2"/>
+        <i3dMapping id="rowUnit_05_shank_noTill" node="0>9|15|4|1|3"/>
+        <i3dMapping id="rowUnit_05_shank_parabolic" node="0>9|15|4|1|4"/>
+        <i3dMapping id="rowUnit_05_springRef_L" node="0>9|15|4|1|5"/>
+        <i3dMapping id="rowUnit_05_springRef_R" node="0>9|15|4|1|6"/>
+        <i3dMapping id="rowUnit_06" node="0>9|16"/>
+        <i3dMapping id="rowUnit_06_coulterArm" node="0>9|16|0"/>
+        <i3dMapping id="rowUnit_06_coulter" node="0>9|16|0|0"/>
+        <i3dMapping id="rowUnit_06_coulterSpringRef" node="0>9|16|0|1"/>
+        <i3dMapping id="rowUnit_06_coulterMount" node="0>9|16|1"/>
+        <i3dMapping id="rowUnit_06_coulterSpring" node="0>9|16|2"/>
+        <i3dMapping id="rowUnit_06_shearBolt" node="0>9|16|3"/>
+        <i3dMapping id="rowUnit_06_shankSB_mrd" node="0>9|16|3|0"/>
+        <i3dMapping id="rowUnit_06_shankSB_noTill" node="0>9|16|3|1"/>
+        <i3dMapping id="rowUnit_06_shankSB_parabolic" node="0>9|16|3|2"/>
+        <i3dMapping id="rowUnit_06_shearMount" node="0>9|16|3|3"/>
+        <i3dMapping id="rowUnit_06_springReset" node="0>9|16|4"/>
+        <i3dMapping id="rowUnit_06_mount" node="0>9|16|4|0"/>
+        <i3dMapping id="rowUnit_06_spring_L" node="0>9|16|4|0|0"/>
+        <i3dMapping id="rowUnit_06_spring_R" node="0>9|16|4|0|1"/>
+        <i3dMapping id="rowUnit_06_shank" node="0>9|16|4|1"/>
+        <i3dMapping id="rowUnit_06_rod_L" node="0>9|16|4|1|0"/>
+        <i3dMapping id="rowUnit_06_rod_R" node="0>9|16|4|1|1"/>
+        <i3dMapping id="rowUnit_06_shank_mrd" node="0>9|16|4|1|2"/>
+        <i3dMapping id="rowUnit_06_shank_noTill" node="0>9|16|4|1|3"/>
+        <i3dMapping id="rowUnit_06_shank_parabolic" node="0>9|16|4|1|4"/>
+        <i3dMapping id="rowUnit_06_springRef_L" node="0>9|16|4|1|5"/>
+        <i3dMapping id="rowUnit_06_springRef_R" node="0>9|16|4|1|6"/>
+        <i3dMapping id="rowUnit_07" node="0>9|17"/>
+        <i3dMapping id="rowUnit_07_coulterArm" node="0>9|17|0"/>
+        <i3dMapping id="rowUnit_07_coulter" node="0>9|17|0|0"/>
+        <i3dMapping id="rowUnit_07_coulterSpringRef" node="0>9|17|0|1"/>
+        <i3dMapping id="rowUnit_07_coulterMount" node="0>9|17|1"/>
+        <i3dMapping id="rowUnit_07_coulterSpring" node="0>9|17|2"/>
+        <i3dMapping id="rowUnit_07_shearBolt" node="0>9|17|3"/>
+        <i3dMapping id="rowUnit_07_shankSB_mrd" node="0>9|17|3|0"/>
+        <i3dMapping id="rowUnit_07_shankSB_noTill" node="0>9|17|3|1"/>
+        <i3dMapping id="rowUnit_07_shankSB_parabolic" node="0>9|17|3|2"/>
+        <i3dMapping id="rowUnit_07_shearMount" node="0>9|17|3|3"/>
+        <i3dMapping id="rowUnit_07_springReset" node="0>9|17|4"/>
+        <i3dMapping id="rowUnit_07_mount" node="0>9|17|4|0"/>
+        <i3dMapping id="rowUnit_07_spring_L" node="0>9|17|4|0|0"/>
+        <i3dMapping id="rowUnit_07_spring_R" node="0>9|17|4|0|1"/>
+        <i3dMapping id="rowUnit_07_shank" node="0>9|17|4|1"/>
+        <i3dMapping id="rowUnit_07_rod_L" node="0>9|17|4|1|0"/>
+        <i3dMapping id="rowUnit_07_rod_R" node="0>9|17|4|1|1"/>
+        <i3dMapping id="rowUnit_07_shank_mrd" node="0>9|17|4|1|2"/>
+        <i3dMapping id="rowUnit_07_shank_noTill" node="0>9|17|4|1|3"/>
+        <i3dMapping id="rowUnit_07_shank_parabolic" node="0>9|17|4|1|4"/>
+        <i3dMapping id="rowUnit_07_springRef_L" node="0>9|17|4|1|5"/>
+        <i3dMapping id="rowUnit_07_springRef_R" node="0>9|17|4|1|6"/>
+        <i3dMapping id="smvSign" node="0>9|18"/>
+        <i3dMapping id="workAreas" node="0>10"/>
+        <i3dMapping id="testArea_height" node="0>10|0"/>
+        <i3dMapping id="testArea_start" node="0>10|1"/>
+        <i3dMapping id="testArea_width" node="0>10|2"/>
+        <i3dMapping id="workArea_height" node="0>10|3"/>
+        <i3dMapping id="workArea_start" node="0>10|4"/>
+        <i3dMapping id="workArea_width" node="0>10|5"/>
+    </i3dMappings>
+</vehicle>

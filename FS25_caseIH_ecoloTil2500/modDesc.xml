@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="104">
+    <author>SWR Entertainment</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Case IH Ecolo-Til 2500</en>
+    </title>
+    <description>
+        <en><![CDATA[Case IH Ecolo-Til 2500 rigid 7-shank ripper.
+
+Store options:
+- Shank type: Parabolic, MRD or No-Till
+- Shank spacing: 30, 36, 38 or 40 in
+- Shank mount: Spring reset or Shear bolt
+- Work lights: Rear, Side or both
+
+Working width: 5.3 m to 7.1 m depending on spacing.
+Recommended power: 210 hp.
+
+SWR Entertainment]]></en>
+    </description>
+    <iconFilename>icon_caseIH_ecoloTil2500.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <storeItems>
+        <storeItem xmlFilename="caseIH_ecoloTil2500.xml"/>
+    </storeItems>
+
+    <l10n>
+        <text name="swr_configuration_shankType"><en>Shank type</en></text>
+        <text name="swr_configuration_shankSpacing"><en>Shank spacing</en></text>
+        <text name="swr_configuration_shankMount"><en>Shank mount</en></text>
+        <text name="swr_configuration_workLights"><en>Work lights</en></text>
+        <text name="swr_springReset"><en>Spring reset</en></text>
+        <text name="swr_shearBolt"><en>Shear bolt</en></text>
+        <text name="swr_workLightsRear"><en>Rear</en></text>
+        <text name="swr_workLightsSide"><en>Side</en></text>
+        <text name="swr_workLightsBoth"><en>Rear + side</en></text>
+    </l10n>
+</modDesc>
