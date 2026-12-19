@@ -500,10 +500,19 @@
                 <turnLightRight node="realLight_turnRight_front"/>
                 <turnLightRight node="realLight_turnRight_rearSide"/>
                 <turnLightRight node="realLight_turnRight_side"/>
-                <light          node="realLight_workRear_01" lightTypes="2"/>
-                <light          node="realLight_workRear_02" lightTypes="2"/>
-                <light          node="realLight_workSide_01" lightTypes="2"/>
-                <light          node="realLight_workSide_02" lightTypes="2"/>
+                <light          node="realLight_workRear_01" lightTypes="1 2"/>
+                <light          node="realLight_workRear_02" lightTypes="1 2"/>
+                <light          node="realLight_workSide_01" lightTypes="1 2"/>
+                <light          node="realLight_workSide_02" lightTypes="1 2"/>
+                <light          node="lensLight_tail_L" lightTypes="0"/>
+                <brakeLight     node="lensLight_tail_L"/>
+                <turnLightLeft  node="lensLight_turn_L"/>
+                <light          node="lensLight_tail_R" lightTypes="0"/>
+                <brakeLight     node="lensLight_tail_R"/>
+                <turnLightRight node="lensLight_turn_R"/>
+                <light          node="lensLight_workRear" lightTypes="1 2"/>
+                <light          node="lensLight_workSide_L" lightTypes="1 2"/>
+                <light          node="lensLight_workSide_R" lightTypes="1 2"/>
             </high>
         </realLights>
     </lights>
@@ -791,5 +800,12 @@
         <i3dMapping id="rowUnit_06_zFx_shank" node="0>9|16|6"/>
         <i3dMapping id="rowUnit_07_zFx_coulter" node="0>9|17|5"/>
         <i3dMapping id="rowUnit_07_zFx_shank" node="0>9|17|6"/>
+        <i3dMapping id="lensLight_tail_L" node="0>5|11"/>
+        <i3dMapping id="lensLight_turn_L" node="0>5|12"/>
+        <i3dMapping id="lensLight_tail_R" node="0>6|11"/>
+        <i3dMapping id="lensLight_turn_R" node="0>6|12"/>
+        <i3dMapping id="lensLight_workRear" node="0>4|0|4"/>
+        <i3dMapping id="lensLight_workSide_L" node="0>5|10|3"/>
+        <i3dMapping id="lensLight_workSide_R" node="0>6|10|3"/>
     </i3dMappings>
 </vehicle>

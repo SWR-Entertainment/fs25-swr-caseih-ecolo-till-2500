@@ -48,6 +48,12 @@
     </Material>
     <Material name="steel_worn" materialId="6" diffuseColor="0.54902 0.54902 0.54902 1" specularColor="0.6 1 1">
     </Material>
+    <Material name="lensGlow_white" materialId="18" emissiveColor="1 0.97 0.9 1" specularColor="0.85098 1 0">
+    </Material>
+    <Material name="lensGlow_red" materialId="19" emissiveColor="1 0 0 1" specularColor="0.85098 1 0">
+    </Material>
+    <Material name="lensGlow_amber" materialId="20" emissiveColor="1 0.35 0 1" specularColor="0.85098 1 0">
+    </Material>
   </Materials>
 
 
@@ -82,6 +88,7 @@
           <Light name="realLight_workRear_02" translation="0.339033 1.33378 0.435729" rotation="-22 -8 -3.43147e-07" clipDistance="75" nodeId="193" type="spot" color="1 0.97 0.9" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="30" coneAngle="75" dropOff="4"/>
           <Shape name="staticLight_workRear" translation="0 1.36 0.5" shapeId="2" clipDistance="300" nodeId="194" castsShadows="true" receiveShadows="true" materialIds="2"/>
           <Shape name="workLight_rear_housing" translation="0 1.21 0.5" shapeId="3" clipDistance="300" nodeId="195" castsShadows="true" receiveShadows="true" materialIds="3,4"/>
+          <Light name="lensLight_workRear" clipDistance="75" nodeId="441" type="point" color="1 0.97 0.9" emitDiffuse="true" emitSpecular="false" castShadowMap="false" range="0.6"><Shape name="lensLight_workRear_lens" translation="0 1.36 0.5" shapeId="2" clipDistance="300" nodeId="442" castsShadows="false" receiveShadows="true" decalLayer="2" materialIds="18"/></Light>
         </TransformGroup>
       </TransformGroup>
       <TransformGroup name="side_L" nodeId="196">
@@ -99,7 +106,10 @@
           <Light name="realLight_workSide_02" translation="2.59346 1.59188 -0.540796" rotation="-15 -40 -1.72576e-06" clipDistance="75" nodeId="208" type="spot" color="1 0.97 0.9" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="30" coneAngle="75" dropOff="4"/>
           <Shape name="staticLight_workSide_L" translation="0 1.61 -0.35" shapeId="9" clipDistance="300" nodeId="209" castsShadows="true" receiveShadows="true" materialIds="2"/>
           <Shape name="workLight_side_housing_L" translation="0 1.49 -0.35" shapeId="10" clipDistance="300" nodeId="210" castsShadows="true" receiveShadows="true" materialIds="3,6,4"/>
+          <Light name="lensLight_workSide_L" clipDistance="75" nodeId="443" type="point" color="1 0.97 0.9" emitDiffuse="true" emitSpecular="false" castShadowMap="false" range="0.6"><Shape name="lensLight_workSide_L_lens" translation="0 1.61 -0.35" shapeId="9" clipDistance="300" nodeId="444" castsShadows="false" receiveShadows="true" decalLayer="2" materialIds="18"/></Light>
         </TransformGroup>
+        <Light name="lensLight_tail_L" clipDistance="75" nodeId="433" type="point" color="1 0 0" emitDiffuse="true" emitSpecular="false" castShadowMap="false" range="0.6"><Shape name="lensLight_tail_L_lens" translation="0 1.77 -0.549" shapeId="7" clipDistance="300" nodeId="434" castsShadows="false" receiveShadows="true" decalLayer="2" materialIds="19"/></Light>
+        <Light name="lensLight_turn_L" clipDistance="75" nodeId="435" type="point" color="1 0.4 0" emitDiffuse="true" emitSpecular="false" castShadowMap="false" range="0.6"><Shape name="lensLight_turn_L_lens" translation="2.4 1.35 -0.35" shapeId="8" clipDistance="300" nodeId="436" castsShadows="false" receiveShadows="true" decalLayer="2" materialIds="20"/></Light>
       </TransformGroup>
       <TransformGroup name="side_R" nodeId="211">
         <Shape name="collision_wing_R" shapeId="11" visibility="false" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="212" castsShadows="false" receiveShadows="true" nonRenderable="true" materialIds="1"/>
@@ -116,7 +126,10 @@
           <Light name="realLight_workSide_01" translation="-2.59346 1.59188 -0.540796" rotation="-15 40 1.72576e-06" clipDistance="75" nodeId="223" type="spot" color="1 0.97 0.9" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.005" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.02" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" softShadowsLightSize="0.01" softShadowsLightDistance="15" softShadowsDepthBiasFactor="5" softShadowsMaxPenumbraSize="0.5" range="30" coneAngle="75" dropOff="4"/>
           <Shape name="staticLight_workSide_R" translation="0 1.61 -0.35" shapeId="16" clipDistance="300" nodeId="224" castsShadows="true" receiveShadows="true" materialIds="2"/>
           <Shape name="workLight_side_housing_R" translation="0 1.49 -0.35" shapeId="17" clipDistance="300" nodeId="225" castsShadows="true" receiveShadows="true" materialIds="3,6,4"/>
+          <Light name="lensLight_workSide_R" clipDistance="75" nodeId="445" type="point" color="1 0.97 0.9" emitDiffuse="true" emitSpecular="false" castShadowMap="false" range="0.6"><Shape name="lensLight_workSide_R_lens" translation="0 1.61 -0.35" shapeId="16" clipDistance="300" nodeId="446" castsShadows="false" receiveShadows="true" decalLayer="2" materialIds="18"/></Light>
         </TransformGroup>
+        <Light name="lensLight_tail_R" clipDistance="75" nodeId="437" type="point" color="1 0 0" emitDiffuse="true" emitSpecular="false" castShadowMap="false" range="0.6"><Shape name="lensLight_tail_R_lens" translation="0 1.77 -0.549" shapeId="14" clipDistance="300" nodeId="438" castsShadows="false" receiveShadows="true" decalLayer="2" materialIds="19"/></Light>
+        <Light name="lensLight_turn_R" clipDistance="75" nodeId="439" type="point" color="1 0.4 0" emitDiffuse="true" emitSpecular="false" castShadowMap="false" range="0.6"><Shape name="lensLight_turn_R_lens" translation="-2.4 1.35 -0.35" shapeId="15" clipDistance="300" nodeId="440" castsShadows="false" receiveShadows="true" decalLayer="2" materialIds="20"/></Light>
       </TransformGroup>
       <Shape name="support_col_front" translation="0 0.03 0.45" shapeId="18" visibility="false" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="226" castsShadows="false" receiveShadows="true" nonRenderable="true" materialIds="1"/>
       <Shape name="support_col_rear" translation="0 0.03 -0.5" shapeId="19" visibility="false" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="227" castsShadows="false" receiveShadows="true" nonRenderable="true" materialIds="1"/>
